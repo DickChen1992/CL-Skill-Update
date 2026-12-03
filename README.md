@@ -21,12 +21,20 @@ git push -u origin main
 ```powershell
 .\Configure_GitHub.ps1 `
   -RepositoryUrl "https://github.com/<账号>/<仓库>.git" `
-  -Mode Raw
+  -Mode Api
 ```
 
-使用 GitHub Raw 时，升级地址为：
+默认使用 GitHub Contents API，避免 Raw CDN 缓存导致新版本延迟出现：
 
-`https://raw.githubusercontent.com/<账号>/<仓库>/main/manifest.json`
+`https://api.github.com/repos/<账号>/<仓库>/contents/manifest.json?ref=main`
+
+也可以改用 GitHub Raw：
+
+```powershell
+.\Configure_GitHub.ps1 `
+  -RepositoryUrl "https://github.com/<账号>/<仓库>.git" `
+  -Mode Raw
+```
 
 也可以使用 GitHub Pages：
 

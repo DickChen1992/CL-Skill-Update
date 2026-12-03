@@ -2,8 +2,8 @@
 param(
     [Parameter(Mandatory = $true)]
     [string]$RepositoryUrl,
-    [ValidateSet("Raw", "Pages", "JsDelivr")]
-    [string]$Mode = "Raw",
+    [ValidateSet("Api", "Raw", "Pages", "JsDelivr")]
+    [string]$Mode = "Api",
     [string]$Branch = "main",
     [string]$PagesUrl
 )
@@ -30,6 +30,9 @@ $repo = $match.Groups["repo"].Value
 $webBase = "https://github.com/$owner/$repo"
 
 switch ($Mode) {
+    "Api" {
+        $manifestUrl = "https://api.github.com/repos/$owner/$repo/contents/manifest.json?ref=$Branch"
+    }
     "Raw" {
         $manifestUrl = "https://raw.githubusercontent.com/$owner/$repo/$Branch/manifest.json"
     }
