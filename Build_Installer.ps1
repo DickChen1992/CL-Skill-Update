@@ -60,6 +60,11 @@ try {
 
     Copy-Item -LiteralPath (Join-Path $installerSourceDir "install.cmd") -Destination $buildRoot
     Copy-Item -LiteralPath (Join-Path $installerSourceDir "Install_CL-Skill.ps1") -Destination $buildRoot
+    [IO.File]::WriteAllText(
+        (Join-Path $buildRoot "version.txt"),
+        $Version,
+        (New-Object Text.UTF8Encoding($false))
+    )
 
     $sedPath = Join-Path $buildRoot "setup.sed"
     $sed = @"
@@ -88,6 +93,7 @@ SourceFiles=SourceFiles
 FILE0=install.cmd
 FILE1=Install_CL-Skill.ps1
 FILE2=payload.zip
+FILE3=version.txt
 
 [SourceFiles]
 SourceFiles0=$buildRoot\
@@ -96,6 +102,7 @@ SourceFiles0=$buildRoot\
 %FILE0%=
 %FILE1%=
 %FILE2%=
+%FILE3%=
 "@
     [IO.File]::WriteAllText($sedPath, $sed, (New-Object Text.UTF8Encoding($false)))
 
