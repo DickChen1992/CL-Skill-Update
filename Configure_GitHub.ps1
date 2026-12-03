@@ -2,8 +2,8 @@
 param(
     [Parameter(Mandatory = $true)]
     [string]$RepositoryUrl,
-    [ValidateSet("JsDelivr", "Api", "Raw", "Pages")]
-    [string]$Mode = "JsDelivr",
+    [ValidateSet("Api", "JsDelivr", "Raw", "Pages")]
+    [string]$Mode = "Api",
     [string]$Branch = "main",
     [string]$PagesUrl
 )
@@ -32,6 +32,7 @@ $webBase = "https://github.com/$owner/$repo"
 switch ($Mode) {
     "Api" {
         $manifestUrl = "https://api.github.com/repos/$owner/$repo/contents/manifest.json?ref=$Branch"
+        $fallbackManifestUrl = "https://cdn.jsdelivr.net/gh/$owner/$repo@$Branch/manifest.json"
     }
     "Raw" {
         $manifestUrl = "https://raw.githubusercontent.com/$owner/$repo/$Branch/manifest.json"
@@ -44,11 +45,13 @@ switch ($Mode) {
     }
     "JsDelivr" {
         $manifestUrl = "https://cdn.jsdelivr.net/gh/$owner/$repo@$Branch/manifest.json"
+        $fallbackManifestUrl = "https://api.github.com/repos/$owner/$repo/contents/manifest.json?ref=$Branch"
     }
 }
 
 $config = Get-Content -LiteralPath $configPath -Raw | ConvertFrom-Json
 $config.manifestUrl = $manifestUrl
+$config | Add-Member -NotePropertyName manifestFallbackUrl -NotePropertyValue $fallbackManifestUrl -Force
 $configText = $config | ConvertTo-Json
 $backupPath = "$configPath.bak-$(Get-Date -Format 'yyyyMMdd-HHmmss')"
 Copy-Item -LiteralPath $configPath -Destination $backupPath -Force

@@ -69,8 +69,9 @@ git push
 ```
 
 推送后重新进入 Allegro，点击
-`CL-Skill > Other > Update > Download Latest Installer`。点击后最新版
-EXE 会下载到 `CL-Skill\Downloads`，校验通过后不会自动执行。
+`CL-Skill > Other > Update > Check for Updates`。如果已是最新版会直接
+弹窗提示；发现新版本会打开下载窗口，将 EXE 下载到 `CL-Skill\Downloads`，
+校验通过后不会自动执行。
 
 ## 本地测试备用方案
 
