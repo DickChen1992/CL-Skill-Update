@@ -1,0 +1,94 @@
+# CL-Skill GitHub 在线升级
+
+本目录可以直接推送到 GitHub。升级包放在 `packages`，版本清单是
+`manifest.json`。CL-Skill 会自动解析清单中的相对包地址，因此不再依赖本地服务器。
+
+## 推送到 GitHub
+
+1. 在 GitHub 创建公开仓库，例如 `CL-Skill-Update`。
+2. 在本目录初始化并推送：
+
+```powershell
+git init -b main
+git add .
+git commit -m "Initial CL-Skill update repository"
+git remote add origin https://github.com/<账号>/<仓库>.git
+git push -u origin main
+```
+
+3. 配置客户机从 GitHub 读取清单：
+
+```powershell
+.\Configure_GitHub.ps1 `
+  -RepositoryUrl "https://github.com/<账号>/<仓库>.git" `
+  -Mode Raw
+```
+
+使用 GitHub Raw 时，升级地址为：
+
+`https://raw.githubusercontent.com/<账号>/<仓库>/main/manifest.json`
+
+也可以使用 GitHub Pages：
+
+```powershell
+.\Configure_GitHub.ps1 `
+  -RepositoryUrl "https://github.com/<账号>/<仓库>.git" `
+  -Mode Pages `
+  -PagesUrl "https://<账号>.github.io/<仓库>/"
+```
+
+国内网络访问 GitHub Raw 不稳定时，可以使用 jsDelivr：
+
+```powershell
+.\Configure_GitHub.ps1 `
+  -RepositoryUrl "https://github.com/<账号>/<仓库>.git" `
+  -Mode JsDelivr
+```
+
+升级地址将变为：
+
+`https://cdn.jsdelivr.net/gh/<账号>/<仓库>@main/manifest.json`
+
+## 发布新版本
+
+在 PowerShell 中执行：
+
+```powershell
+.\Publish_Release.ps1 -Version 1.0.1 -Notes "本次更新说明"
+git add .
+git commit -m "Release 1.0.1"
+git push
+```
+
+推送后重新进入 Allegro，点击 `Update > Check and Install Online`。
+
+## 本地测试备用方案
+
+## 本地测试
+
+1. 双击 `Start_UpdateServer.cmd`。
+2. 保持服务器窗口运行。
+3. 启动 Allegro，点击 `Update > Check and Install Online`。
+4. 本地默认清单地址为 `http://127.0.0.1:8765/manifest.json`。
+
+脚本会：
+
+1. 从 `C:\Cadence\SPB_Data\CL-Skill` 收集插件文件。
+2. 排除 `Updater`、`Logs` 和 `Backups`。
+3. 生成 `packages\CL-Skill-版本号.zip`。
+4. 计算 SHA256。
+5. 更新 `manifest.json`。
+
+正式部署时，将整个目录上传到公司 HTTP/HTTPS 静态文件服务器，
+然后修改客户机上的：
+
+`C:\Cadence\SPB_Data\CL-Skill\Updater\config.json`
+
+将 `manifestUrl` 改为正式清单地址。
+
+## 更新原则
+
+- 只有远端版本高于本地版本时才安装。
+- 每次安装前自动备份到 CL-Skill 的 `Backups` 目录。
+- 下载包必须通过 SHA256 校验。
+- 更新完成后需要重启 Allegro。
