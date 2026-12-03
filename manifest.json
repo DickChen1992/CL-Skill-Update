@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.4.2",
-    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.2.exe",
+    "latestVersion":  "1.4.3",
+    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.3.exe",
     "packageUrls":  [
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.2.exe",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.4.2/CL-Skill-Setup-1.4.2.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.4.2.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.4.2.exe"
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.3.exe",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.4.3/CL-Skill-Setup-1.4.3.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.4.3.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.4.3.exe"
                     ],
-    "sha256":  "A7B6408500B85FA9C473F9A8FAB6DA38EE99358E472981634DD7F21D15359BC7",
-    "publishedAt":  "2026-12-04T00:07:36.3018531+08:00",
-    "notes":  "Refine Options checklist layout and save logs beside the PCB file."
+    "sha256":  "09D5956080CC1924CA3561AD32CA3193D689B0C99F8B8A19BDC506CFDB3F5D4A",
+    "publishedAt":  "2026-12-04T00:14:01.4576632+08:00",
+    "notes":  "Improve Options layout, highlight current item, and fix PCB-folder log saving."
 }
