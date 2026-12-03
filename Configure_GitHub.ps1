@@ -57,7 +57,7 @@ Copy-Item -LiteralPath $configPath -Destination $backupPath -Force
 
 Push-Location $repositoryRoot
 try {
-    $existingRemote = git remote get-url origin 2>$null
+    $existingRemote = git config --get remote.origin.url
     if ($LASTEXITCODE -eq 0 -and $existingRemote) {
         git remote set-url origin $RepositoryUrl
     }
