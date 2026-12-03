@@ -123,10 +123,37 @@ SourceFiles0=$buildRoot\
     }
 
     $hash = (Get-FileHash -LiteralPath $installerPath -Algorithm SHA256).Hash
+    $origin = git config --get remote.origin.url
+    $owner = $null
+    $repo = $null
+    if ($origin -match "github\.com[/:](?<owner>[^/]+)/(?<repo>[^/]+?)(?:\.git)?$") {
+        $owner = $Matches["owner"]
+        $repo = $Matches["repo"]
+    }
+
+    $packageUrls = New-Object System.Collections.Generic.List[string]
+    if ($owner -and $repo) {
+        $packageUrls.Add(
+            "https://github.com/$owner/$repo/releases/download/v$Version/$installerName"
+        )
+        $packageUrls.Add(
+            "https://cdn.jsdelivr.net/gh/$owner/$repo@main/packages/$installerName"
+        )
+        $packageUrls.Add(
+            "https://raw.githubusercontent.com/$owner/$repo/main/packages/$installerName"
+        )
+        $packageUrl = $packageUrls[0]
+    }
+    else {
+        $packageUrl = "packages/$installerName"
+        $packageUrls.Add($packageUrl)
+    }
+
     $manifest = [ordered]@{
         product = "CL-Skill"
         latestVersion = $Version
-        packageUrl = "packages/$installerName"
+        packageUrl = $packageUrl
+        packageUrls = @($packageUrls)
         sha256 = $hash
         publishedAt = (Get-Date).ToString("o")
         notes = $Notes

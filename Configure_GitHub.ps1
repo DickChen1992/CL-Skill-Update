@@ -2,8 +2,8 @@
 param(
     [Parameter(Mandatory = $true)]
     [string]$RepositoryUrl,
-    [ValidateSet("Api", "JsDelivr", "Raw", "Pages")]
-    [string]$Mode = "Api",
+    [ValidateSet("Raw", "Api", "JsDelivr", "Pages")]
+    [string]$Mode = "Raw",
     [string]$Branch = "main",
     [string]$PagesUrl
 )
@@ -32,10 +32,11 @@ $webBase = "https://github.com/$owner/$repo"
 switch ($Mode) {
     "Api" {
         $manifestUrl = "https://api.github.com/repos/$owner/$repo/contents/manifest.json?ref=$Branch"
-        $fallbackManifestUrl = "https://cdn.jsdelivr.net/gh/$owner/$repo@$Branch/manifest.json"
+        $fallbackManifestUrl = "https://raw.githubusercontent.com/$owner/$repo/$Branch/manifest.json"
     }
     "Raw" {
         $manifestUrl = "https://raw.githubusercontent.com/$owner/$repo/$Branch/manifest.json"
+        $fallbackManifestUrl = "https://cdn.jsdelivr.net/gh/$owner/$repo@$Branch/manifest.json"
     }
     "Pages" {
         if (-not $PagesUrl) {
@@ -45,7 +46,7 @@ switch ($Mode) {
     }
     "JsDelivr" {
         $manifestUrl = "https://cdn.jsdelivr.net/gh/$owner/$repo@$Branch/manifest.json"
-        $fallbackManifestUrl = "https://api.github.com/repos/$owner/$repo/contents/manifest.json?ref=$Branch"
+        $fallbackManifestUrl = "https://raw.githubusercontent.com/$owner/$repo/$Branch/manifest.json"
     }
 }
 

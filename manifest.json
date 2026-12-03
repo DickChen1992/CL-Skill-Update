@@ -1,8 +1,13 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.0.6",
-    "packageUrl":  "packages/CL-Skill-Setup-1.0.6.exe",
-    "sha256":  "8283BF691B41C57FA17750ADFB4C7618E02F5306783E5CA4280917F5B845CB2B",
-    "publishedAt":  "2026-12-03T22:17:05.1234787+08:00",
-    "notes":  "Add Chinese Help popup and restore Help/Uninstall under Other."
+    "latestVersion":  "1.0.7",
+    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.0.7/CL-Skill-Setup-1.0.7.exe",
+    "packageUrls":  [
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.0.7/CL-Skill-Setup-1.0.7.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.0.7.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.0.7.exe"
+                    ],
+    "sha256":  "8C641530911EB595796695A9927ED1A770146D6F0FB16DF3C9A06D67A3766E5A",
+    "publishedAt":  "2026-12-03T22:30:28.8348741+08:00",
+    "notes":  "Fix installer download with GitHub Release, jsDelivr and Raw fallback."
 }
