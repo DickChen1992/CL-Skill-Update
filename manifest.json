@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.2.1",
-    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.2.1.exe",
+    "latestVersion":  "1.3.0",
+    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.3.0.exe",
     "packageUrls":  [
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.2.1.exe",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.2.1/CL-Skill-Setup-1.2.1.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.2.1.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.2.1.exe"
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.3.0.exe",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.3.0/CL-Skill-Setup-1.3.0.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.3.0.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.3.0.exe"
                     ],
-    "sha256":  "54F423E18539E40602E6267BB798B26458F3304447BF5EEF3C35596F55F14BA7",
-    "publishedAt":  "2026-12-03T23:37:58.4961545+08:00",
-    "notes":  "Add graphical Mark point recognition for circular copper shapes."
+    "sha256":  "7D63D24E672C6681FE4A2408E75957FB3319EE3A5BAD666CA65F15F2552BB379",
+    "publishedAt":  "2026-12-03T23:48:37.9502133+08:00",
+    "notes":  "Manual PCB Layout check list with three confirmation items and logs."
 }

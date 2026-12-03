@@ -44,7 +44,7 @@ function Install-Payload {
             "CL-Skill_Paths.il",
             "AutoArtwork\CL-Skill_Menu.il",
             "CheckList\CL-Skill_CheckList.il",
-            "CheckList\Show-CheckListResult.ps1",
+            "CheckList\Manual-CheckList.ps1",
             "Updater\CL-Skill_Updater.ps1",
             "Updater\CL-Skill_UpdateUI.ps1",
             "Updater\CL-Skill_HelpUI.ps1"
