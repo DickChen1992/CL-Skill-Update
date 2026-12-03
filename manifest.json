@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.1.0",
-    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.1.0.exe",
+    "latestVersion":  "1.2.0",
+    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.2.0.exe",
     "packageUrls":  [
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.1.0.exe",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.1.0/CL-Skill-Setup-1.1.0.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.1.0.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.1.0.exe"
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.2.0.exe",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.2.0/CL-Skill-Setup-1.2.0.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.2.0.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.2.0.exe"
                     ],
-    "sha256":  "9D8D40F97E4E784070D8BC2A42CE304A3E18EACD9523DC58990F6C494CFC61D8",
-    "publishedAt":  "2026-12-03T22:49:51.9597083+08:00",
-    "notes":  "Direct Update menu and VS Code style dark installer."
+    "sha256":  "2C9CD082ACC33E03B6FF442790716FB31817A49B8E765E3FAB86E2D69FD7ABE3",
+    "publishedAt":  "2026-12-03T23:27:40.5716139+08:00",
+    "notes":  "Add PCB Layout Check List with Mark point count check."
 }
