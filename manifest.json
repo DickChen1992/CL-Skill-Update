@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.3.0",
-    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.3.0.exe",
+    "latestVersion":  "1.4.0",
+    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.0.exe",
     "packageUrls":  [
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.3.0.exe",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.3.0/CL-Skill-Setup-1.3.0.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.3.0.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.3.0.exe"
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.0.exe",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.4.0/CL-Skill-Setup-1.4.0.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.4.0.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.4.0.exe"
                     ],
-    "sha256":  "7D63D24E672C6681FE4A2408E75957FB3319EE3A5BAD666CA65F15F2552BB379",
-    "publishedAt":  "2026-12-03T23:48:37.9502133+08:00",
-    "notes":  "Manual PCB Layout check list with three confirmation items and logs."
+    "sha256":  "2A359EC160732A2151F6898B86F40E0272E5CA1DD9FA6A11AF299FCAA0A077E6",
+    "publishedAt":  "2026-12-03T23:56:55.3375041+08:00",
+    "notes":  "Move manual checklist into Allegro Options panel with persistent item state."
 }
