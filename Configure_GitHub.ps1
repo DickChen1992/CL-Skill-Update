@@ -2,8 +2,8 @@
 param(
     [Parameter(Mandatory = $true)]
     [string]$RepositoryUrl,
-    [ValidateSet("Api", "Raw", "Pages", "JsDelivr")]
-    [string]$Mode = "Api",
+    [ValidateSet("JsDelivr", "Api", "Raw", "Pages")]
+    [string]$Mode = "JsDelivr",
     [string]$Branch = "main",
     [string]$PagesUrl
 )

@@ -21,19 +21,19 @@ git push -u origin main
 ```powershell
 .\Configure_GitHub.ps1 `
   -RepositoryUrl "https://github.com/<账号>/<仓库>.git" `
-  -Mode Api
+  -Mode JsDelivr
 ```
 
-默认使用 GitHub Contents API，避免 Raw CDN 缓存导致新版本延迟出现：
+默认使用 jsDelivr 读取 GitHub 仓库，兼顾国内网络访问速度和缓存刷新：
 
-`https://api.github.com/repos/<账号>/<仓库>/contents/manifest.json?ref=main`
+`https://cdn.jsdelivr.net/gh/<账号>/<仓库>@main/manifest.json`
 
-也可以改用 GitHub Raw：
+也可以改用 GitHub Contents API：
 
 ```powershell
 .\Configure_GitHub.ps1 `
   -RepositoryUrl "https://github.com/<账号>/<仓库>.git" `
-  -Mode Raw
+  -Mode Api
 ```
 
 也可以使用 GitHub Pages：
@@ -45,17 +45,17 @@ git push -u origin main
   -PagesUrl "https://<账号>.github.io/<仓库>/"
 ```
 
-国内网络访问 GitHub Raw 不稳定时，可以使用 jsDelivr：
+也可以直接使用 GitHub Raw：
 
 ```powershell
 .\Configure_GitHub.ps1 `
   -RepositoryUrl "https://github.com/<账号>/<仓库>.git" `
-  -Mode JsDelivr
+  -Mode Raw
 ```
 
-升级地址将变为：
+Raw 的地址为：
 
-`https://cdn.jsdelivr.net/gh/<账号>/<仓库>@main/manifest.json`
+`https://raw.githubusercontent.com/<账号>/<仓库>/main/manifest.json`
 
 ## 发布新版本
 
@@ -77,7 +77,8 @@ git push
 
 1. 双击 `Start_UpdateServer.cmd`。
 2. 保持服务器窗口运行。
-3. 启动 Allegro，点击 `Update > Check and Install Online`。
+3. 启动 Allegro，点击
+   `CL-Skill > Other > Update > Check and Install Online`。
 4. 本地默认清单地址为 `http://127.0.0.1:8765/manifest.json`。
 
 脚本会：
