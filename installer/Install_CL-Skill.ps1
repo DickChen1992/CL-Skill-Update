@@ -336,7 +336,7 @@ function Show-Installer {
             $dialog.SelectedPath = $pathBox.Text
         }
         if ($dialog.ShowDialog($form) -eq [Windows.Forms.DialogResult]::OK) {
-            $pathBox.Text = Join-Path $dialog.SelectedPath "CL-Skill"
+            $pathBox.Text = $dialog.SelectedPath
         }
     })
 
