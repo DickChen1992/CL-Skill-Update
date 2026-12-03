@@ -2,8 +2,8 @@
 param(
     [Parameter(Mandatory = $true)]
     [string]$RepositoryUrl,
-    [ValidateSet("Raw", "Api", "JsDelivr", "Pages")]
-    [string]$Mode = "Raw",
+    [ValidateSet("Pages", "Raw", "Api", "JsDelivr")]
+    [string]$Mode = "Pages",
     [string]$Branch = "main",
     [string]$PagesUrl
 )
@@ -43,6 +43,7 @@ switch ($Mode) {
             $PagesUrl = "https://$owner.github.io/$repo/"
         }
         $manifestUrl = ([Uri]::new($PagesUrl, "manifest.json")).AbsoluteUri
+        $fallbackManifestUrl = "https://raw.githubusercontent.com/$owner/$repo/$Branch/manifest.json"
     }
     "JsDelivr" {
         $manifestUrl = "https://cdn.jsdelivr.net/gh/$owner/$repo@$Branch/manifest.json"

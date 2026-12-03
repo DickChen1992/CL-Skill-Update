@@ -134,6 +134,9 @@ SourceFiles0=$buildRoot\
     $packageUrls = New-Object System.Collections.Generic.List[string]
     if ($owner -and $repo) {
         $packageUrls.Add(
+            "https://$($owner.ToLower()).github.io/$repo/packages/$installerName"
+        )
+        $packageUrls.Add(
             "https://github.com/$owner/$repo/releases/download/v$Version/$installerName"
         )
         $packageUrls.Add(

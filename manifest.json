@@ -1,13 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.0.7",
-    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.0.7/CL-Skill-Setup-1.0.7.exe",
+    "latestVersion":  "1.0.8",
+    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.0.8.exe",
     "packageUrls":  [
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.0.7/CL-Skill-Setup-1.0.7.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.0.7.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.0.7.exe"
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.0.8.exe",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.0.8/CL-Skill-Setup-1.0.8.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.0.8.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.0.8.exe"
                     ],
-    "sha256":  "8C641530911EB595796695A9927ED1A770146D6F0FB16DF3C9A06D67A3766E5A",
-    "publishedAt":  "2026-12-03T22:30:28.8348741+08:00",
-    "notes":  "Fix installer download with GitHub Release, jsDelivr and Raw fallback."
+    "sha256":  "0AEB192DFC4A1A0CEB34DC2AE3C0338E304F21C8ABED53B9275C0237786C0B83",
+    "publishedAt":  "2026-12-03T22:32:59.1788288+08:00",
+    "notes":  "Use GitHub Pages, Release, jsDelivr and Raw download fallback."
 }
