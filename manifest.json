@@ -1,8 +1,8 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.0.5",
-    "packageUrl":  "packages/CL-Skill-Setup-1.0.5.exe",
-    "sha256":  "6E3F8BE2BB3ECDA9D12F1AEAFAD5B5DB7C631A894F8FA3034E86E452B2C8A0F0",
-    "publishedAt":  "2026-12-03T21:57:43.0022542+08:00",
-    "notes":  "Chinese installer UI; single Update entry under Other; Design By Chen Long."
+    "latestVersion":  "1.0.6",
+    "packageUrl":  "packages/CL-Skill-Setup-1.0.6.exe",
+    "sha256":  "8283BF691B41C57FA17750ADFB4C7618E02F5306783E5CA4280917F5B845CB2B",
+    "publishedAt":  "2026-12-03T22:17:05.1234787+08:00",
+    "notes":  "Add Chinese Help popup and restore Help/Uninstall under Other."
 }

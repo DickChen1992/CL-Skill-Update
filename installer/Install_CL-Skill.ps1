@@ -44,7 +44,8 @@ function Install-Payload {
             "CL-Skill_Paths.il",
             "AutoArtwork\CL-Skill_Menu.il",
             "Updater\CL-Skill_Updater.ps1",
-            "Updater\CL-Skill_UpdateUI.ps1"
+            "Updater\CL-Skill_UpdateUI.ps1",
+            "Updater\CL-Skill_HelpUI.ps1"
         )) {
             if (-not (Test-Path -LiteralPath (Join-Path $payloadRoot $requiredFile) -PathType Leaf)) {
                 throw "安装数据校验失败，缺少文件：$requiredFile"
