@@ -1,8 +1,8 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.0.1",
-    "packageUrl":  "packages/CL-Skill-1.0.1.zip",
-    "sha256":  "5FA6B37EA108697D4739A17165F6EDC2C67C47F3365C4C0211E52ABB37CDE7C4",
-    "publishedAt":  "2026-12-03T21:42:39.0604115+08:00",
-    "notes":  "Move Update menu under CL-Skill \u003e Other."
+    "latestVersion":  "1.0.2",
+    "packageUrl":  "packages/CL-Skill-Setup-1.0.2.exe",
+    "sha256":  "CDB21AA28651B650F64169FB38BCE7A9745B75B66929F6BE62CD8503FDBDC103",
+    "publishedAt":  "2026-12-03T21:50:57.9967116+08:00",
+    "notes":  "Download the latest EXE installer from the Update menu."
 }

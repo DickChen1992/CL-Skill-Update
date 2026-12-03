@@ -62,14 +62,15 @@ Raw 的地址为：
 在 PowerShell 中执行：
 
 ```powershell
-.\Publish_Release.ps1 -Version 1.0.1 -Notes "本次更新说明"
+.\Build_Installer.ps1 -Version 1.0.2 -Notes "本次更新说明"
 git add .
-git commit -m "Release 1.0.1"
+git commit -m "Release 1.0.2"
 git push
 ```
 
 推送后重新进入 Allegro，点击
-`CL-Skill > Other > Update > Check and Install Online`。
+`CL-Skill > Other > Update > Download Latest Installer`。点击后最新版
+EXE 会下载到 `CL-Skill\Downloads`，校验通过后不会自动执行。
 
 ## 本地测试备用方案
 
