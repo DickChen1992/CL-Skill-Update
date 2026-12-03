@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.4.0",
-    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.0.exe",
+    "latestVersion":  "1.4.1",
+    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.1.exe",
     "packageUrls":  [
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.0.exe",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.4.0/CL-Skill-Setup-1.4.0.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.4.0.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.4.0.exe"
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.1.exe",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.4.1/CL-Skill-Setup-1.4.1.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.4.1.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.4.1.exe"
                     ],
-    "sha256":  "2A359EC160732A2151F6898B86F40E0272E5CA1DD9FA6A11AF299FCAA0A077E6",
-    "publishedAt":  "2026-12-03T23:56:55.3375041+08:00",
-    "notes":  "Move manual checklist into Allegro Options panel with persistent item state."
+    "sha256":  "72EED7E3F6189A2407861020FE8DEB1D109C3DD690F9189A55BC183D1D9B15BF",
+    "publishedAt":  "2026-12-04T00:02:06.7294337+08:00",
+    "notes":  "Keep Check List active in Allegro Options panel until closed."
 }
