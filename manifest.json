@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.4.4",
-    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.4.exe",
+    "latestVersion":  "1.4.5",
+    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.5.exe",
     "packageUrls":  [
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.4.exe",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.4.4/CL-Skill-Setup-1.4.4.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.4.4.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.4.4.exe"
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.4.5.exe",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.4.5/CL-Skill-Setup-1.4.5.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.4.5.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.4.5.exe"
                     ],
-    "sha256":  "1ABC87CC3B9A217F929C4E3E7F0EDD9573AB04C50D7D0F7081388A9A8CEE4064",
-    "publishedAt":  "2026-12-04T00:16:20.7359365+08:00",
-    "notes":  "Eliminate Options form overlap and keep PCB-folder logging."
+    "sha256":  "58FAFCD2BEFF9A9CA9162F0DB55F5E482C5B7C125930EC15D9C6D81313492654",
+    "publishedAt":  "2026-12-04T00:23:13.6059521+08:00",
+    "notes":  "Fix list API, improve spacing, and guarantee PCB-folder log save."
 }
