@@ -60,7 +60,8 @@ git commit -m "Release 1.0.1"
 git push
 ```
 
-推送后重新进入 Allegro，点击 `Update > Check and Install Online`。
+推送后重新进入 Allegro，点击
+`CL-Skill > Other > Update > Check and Install Online`。
 
 ## 本地测试备用方案
 

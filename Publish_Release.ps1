@@ -32,6 +32,17 @@ try {
             Copy-Item -LiteralPath $_.FullName -Destination $payloadRoot -Recurse -Force
         }
 
+    # Keep the updater core local, but distribute menu command changes online.
+    $updaterMenuSource = Join-Path $SourceRoot "Updater\CL-Skill_Update.il"
+    if (Test-Path -LiteralPath $updaterMenuSource -PathType Leaf) {
+        $updaterPayloadRoot = Join-Path $payloadRoot "Updater"
+        New-Item -ItemType Directory -Force -Path $updaterPayloadRoot | Out-Null
+        Copy-Item `
+            -LiteralPath $updaterMenuSource `
+            -Destination (Join-Path $updaterPayloadRoot "CL-Skill_Update.il") `
+            -Force
+    }
+
     Add-Type -AssemblyName System.IO.Compression.FileSystem
     if (Test-Path -LiteralPath $packagePath) {
         Remove-Item -LiteralPath $packagePath -Force
