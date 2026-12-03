@@ -139,14 +139,14 @@ function Show-Installer {
 
     [Windows.Forms.Application]::EnableVisualStyles()
 
-    $navy = [Drawing.Color]::FromArgb(6, 20, 31)
-    $panel = [Drawing.Color]::FromArgb(10, 39, 54)
-    $panelLight = [Drawing.Color]::FromArgb(15, 58, 76)
-    $cyan = [Drawing.Color]::FromArgb(43, 220, 248)
-    $green = [Drawing.Color]::FromArgb(93, 241, 184)
-    $amber = [Drawing.Color]::FromArgb(255, 193, 92)
-    $textMain = [Drawing.Color]::FromArgb(232, 250, 253)
-    $textMuted = [Drawing.Color]::FromArgb(142, 187, 200)
+    $navy = [Drawing.Color]::FromArgb(30, 30, 30)
+    $panel = [Drawing.Color]::FromArgb(37, 37, 38)
+    $panelLight = [Drawing.Color]::FromArgb(45, 45, 48)
+    $cyan = [Drawing.Color]::FromArgb(0, 122, 204)
+    $green = [Drawing.Color]::FromArgb(78, 201, 176)
+    $amber = [Drawing.Color]::FromArgb(220, 220, 170)
+    $textMain = [Drawing.Color]::FromArgb(204, 204, 204)
+    $textMuted = [Drawing.Color]::FromArgb(150, 150, 150)
 
     $form = New-Object Windows.Forms.Form
     $form.Text = "CL-Skill 安装程序"
@@ -167,7 +167,7 @@ function Show-Installer {
         $g.FillRectangle($panelBrush, 22, 22, 716, 456)
         $panelBrush.Dispose()
 
-        $dotBrush = New-Object Drawing.SolidBrush([Drawing.Color]::FromArgb(35, 82, 100))
+        $dotBrush = New-Object Drawing.SolidBrush([Drawing.Color]::FromArgb(48, 48, 48))
         for ($x = 42; $x -lt 730; $x += 24) {
             for ($y = 42; $y -lt 470; $y += 24) {
                 $g.FillEllipse($dotBrush, $x, $y, 2, 2)
@@ -175,14 +175,14 @@ function Show-Installer {
         }
         $dotBrush.Dispose()
 
-        $edgePen = New-Object Drawing.Pen([Drawing.Color]::FromArgb(120, 43, 220, 248), 1)
+        $edgePen = New-Object Drawing.Pen([Drawing.Color]::FromArgb(75, 75, 75), 1)
         $g.DrawRectangle($edgePen, 22, 22, 715, 455)
         $edgePen.Dispose()
     })
 
     $title = New-Object Windows.Forms.Label
     $title.Text = "CL-SKILL"
-    $title.Font = New-Object Drawing.Font("Bahnschrift SemiBold", 27, [Drawing.FontStyle]::Bold)
+    $title.Font = New-Object Drawing.Font("Segoe UI Semibold", 27, [Drawing.FontStyle]::Bold)
     $title.ForeColor = $cyan
     $title.BackColor = [Drawing.Color]::Transparent
     $title.Location = New-Object Drawing.Point(48, 42)
@@ -222,7 +222,7 @@ function Show-Installer {
     $form.Controls.Add($closeTop)
 
     $divider = New-Object Windows.Forms.Panel
-    $divider.BackColor = [Drawing.Color]::FromArgb(80, 43, 220, 248)
+    $divider.BackColor = [Drawing.Color]::FromArgb(75, 75, 75)
     $divider.Location = New-Object Drawing.Point(48, 142)
     $divider.Size = New-Object Drawing.Size(660, 1)
     $form.Controls.Add($divider)
@@ -239,7 +239,7 @@ function Show-Installer {
     $pathBox = New-Object Windows.Forms.TextBox
     $pathBox.Location = New-Object Drawing.Point(48, 192)
     $pathBox.Size = New-Object Drawing.Size(534, 30)
-    $pathBox.BackColor = [Drawing.Color]::FromArgb(5, 27, 39)
+    $pathBox.BackColor = [Drawing.Color]::FromArgb(30, 30, 30)
     $pathBox.ForeColor = $textMain
     $pathBox.BorderStyle = [Windows.Forms.BorderStyle]::FixedSingle
     $pathBox.Font = New-Object Drawing.Font("Consolas", 10)
@@ -251,10 +251,10 @@ function Show-Installer {
     $browse.Location = New-Object Drawing.Point(592, 190)
     $browse.Size = New-Object Drawing.Size(116, 34)
     $browse.FlatStyle = [Windows.Forms.FlatStyle]::Flat
-    $browse.FlatAppearance.BorderColor = $cyan
+    $browse.FlatAppearance.BorderColor = [Drawing.Color]::FromArgb(90, 90, 90)
     $browse.FlatAppearance.BorderSize = 1
     $browse.BackColor = $panelLight
-    $browse.ForeColor = $cyan
+    $browse.ForeColor = $textMain
     $browse.Cursor = [Windows.Forms.Cursors]::Hand
     $form.Controls.Add($browse)
 
@@ -276,7 +276,7 @@ function Show-Installer {
     $form.Controls.Add($warningLabel)
 
     $statusPanel = New-Object Windows.Forms.Panel
-    $statusPanel.BackColor = [Drawing.Color]::FromArgb(12, 49, 63)
+    $statusPanel.BackColor = [Drawing.Color]::FromArgb(45, 45, 48)
     $statusPanel.Location = New-Object Drawing.Point(48, 320)
     $statusPanel.Size = New-Object Drawing.Size(660, 44)
     $form.Controls.Add($statusPanel)
@@ -302,7 +302,7 @@ function Show-Installer {
     $installButton.FlatStyle = [Windows.Forms.FlatStyle]::Flat
     $installButton.FlatAppearance.BorderSize = 0
     $installButton.BackColor = $cyan
-    $installButton.ForeColor = [Drawing.Color]::FromArgb(3, 24, 32)
+    $installButton.ForeColor = [Drawing.Color]::White
     $installButton.Font = New-Object Drawing.Font("Microsoft YaHei UI", 10, [Drawing.FontStyle]::Bold)
     $installButton.Cursor = [Windows.Forms.Cursors]::Hand
     $form.Controls.Add($installButton)
@@ -312,7 +312,7 @@ function Show-Installer {
     $cancelButton.Location = New-Object Drawing.Point(48, 386)
     $cancelButton.Size = New-Object Drawing.Size(100, 44)
     $cancelButton.FlatStyle = [Windows.Forms.FlatStyle]::Flat
-    $cancelButton.FlatAppearance.BorderColor = [Drawing.Color]::FromArgb(72, 116, 130)
+    $cancelButton.FlatAppearance.BorderColor = [Drawing.Color]::FromArgb(75, 75, 75)
     $cancelButton.FlatAppearance.BorderSize = 1
     $cancelButton.BackColor = $panel
     $cancelButton.ForeColor = $textMuted
@@ -322,7 +322,7 @@ function Show-Installer {
     $author = New-Object Windows.Forms.Label
     $author.Text = "Design By Chen Long"
     $author.Font = New-Object Drawing.Font("Consolas", 9)
-    $author.ForeColor = [Drawing.Color]::FromArgb(85, 139, 155)
+    $author.ForeColor = [Drawing.Color]::FromArgb(130, 130, 130)
     $author.BackColor = [Drawing.Color]::Transparent
     $author.Location = New-Object Drawing.Point(272, 448)
     $author.Size = New-Object Drawing.Size(250, 20)
