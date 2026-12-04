@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.15",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.15.exe?v=d0aabe1b2be96a738e720a8a932db174cd4063a85e06e3978c7112fc975b55fb",
+    "latestVersion":  "1.6.16",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.16.exe?v=271cb48f1a96bc843c3021df9196ee9db104e82295ddff87a63b07b21eb74eda",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.15.exe?v=d0aabe1b2be96a738e720a8a932db174cd4063a85e06e3978c7112fc975b55fb",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.15/CL-Skill-Setup-1.6.15.exe?v=d0aabe1b2be96a738e720a8a932db174cd4063a85e06e3978c7112fc975b55fb",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.15.exe?v=d0aabe1b2be96a738e720a8a932db174cd4063a85e06e3978c7112fc975b55fb",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.15.exe?v=d0aabe1b2be96a738e720a8a932db174cd4063a85e06e3978c7112fc975b55fb"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.16.exe?v=271cb48f1a96bc843c3021df9196ee9db104e82295ddff87a63b07b21eb74eda",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.16/CL-Skill-Setup-1.6.16.exe?v=271cb48f1a96bc843c3021df9196ee9db104e82295ddff87a63b07b21eb74eda",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.16.exe?v=271cb48f1a96bc843c3021df9196ee9db104e82295ddff87a63b07b21eb74eda",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.16.exe?v=271cb48f1a96bc843c3021df9196ee9db104e82295ddff87a63b07b21eb74eda"
                     ],
-    "sha256":  "D0AABE1B2BE96A738E720A8A932DB174CD4063A85E06E3978C7112FC975B55FB",
-    "publishedAt":  "2026-12-04T16:20:28.5936898+08:00",
-    "notes":  "Fix Update menu on machines where CL-Skill_Update.il was not preloaded; route Update and ud through the stable CLS_OpenUpdate entry with automatic reload and direct UI fallback."
+    "sha256":  "271CB48F1A96BC843C3021DF9196EE9DB104E82295DDFF87A63B07B21EB74EDA",
+    "publishedAt":  "2026-12-04T16:28:05.4041714+08:00",
+    "notes":  "Fix Update component path detection across installation directories and add a latest-release browser fallback when updater scripts are missing."
 }

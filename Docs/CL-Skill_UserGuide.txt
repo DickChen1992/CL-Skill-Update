@@ -117,7 +117,8 @@ un       Uninstall CL-Skill          CLS_Uninstall
 
 1. Update（ud）
    菜单路径：CL-Skill > Other > Update
-   稳定入口为 CLS_OpenUpdate；更新模块未加载时会自动补加载。
+   稳定入口为 CLS_OpenUpdate；会自动搜索常见安装目录并启动更新界面。
+   如果更新脚本缺失，会自动打开最新版下载页。
    检查 GitHub 在线清单并下载最新安装程序。
    下载完成后先校验 SHA256，再保存到 CL-Skill\Downloads。
    请关闭 Allegro 后运行下载的安装程序，安装完成再重新启动 Allegro。
@@ -157,7 +158,7 @@ un       Uninstall CL-Skill          CLS_Uninstall
 3. 安装、升级、增加 Align Tool 后都需要重新启动 Allegro。
 4. 如果菜单存在但快捷键无效，优先检查 CL-Skill_Shortcuts.il 是否加载，
    并确认快捷键没有被其他 Skill 覆盖。
-5. 如果 Help 窗口提示手册缺失，请重新安装 CL-Skill 1.6.15 或更高版本。
+5. 如果 Help 窗口提示手册缺失，请重新安装 CL-Skill 1.6.16 或更高版本。
 
 
 文件位置
