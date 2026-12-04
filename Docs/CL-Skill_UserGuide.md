@@ -1,7 +1,7 @@
 # CL-Skill 详细使用手册
 
 适用环境：Allegro PCB Editor 16.6  
-适用版本：CL-Skill 1.6.14 及以上  
+适用版本：CL-Skill 1.6.15 及以上  
 菜单位置：`CL-Skill`
 
 > 安装、升级或新增 Skill 后，请完全退出 Allegro 再重新启动，使菜单、快捷键和命令重新加载。
@@ -84,7 +84,7 @@ C:\Cadence\SPB_Data\pcbenv\PanelLib
 | `qd` | Quick Create Dpair | `qdp` | 快速创建差分对 |
 | `sk` | Auto Adjust Silkscreen | `CLS_AutoSilk` | 统一并居中丝印字符 |
 | `rp` | Rename Pin Number | `CLS_RenamePinNumber` / `rpn` | 重命名封装引脚号 |
-| `ud` | Update | `CLS_UpdateInstall` | 检查并下载在线升级包 |
+| `ud` | Update | `CLS_OpenUpdate` | 检查并下载在线升级包 |
 | `hp` | Help | `CLS_Help` | 打开用户手册 |
 | `un` | Uninstall CL-Skill | `CLS_Uninstall` | 卸载 CL-Skill |
 
@@ -780,7 +780,7 @@ DP_<第一条网络名>
 
 **菜单：** `CL-Skill > Other > Update`  
 **快捷键：** `ud`  
-**命令：** `CLS_UpdateInstall`
+**命令：** `CLS_OpenUpdate`
 
 ### 用途
 
@@ -824,6 +824,7 @@ DP_<第一条网络名>
 - 更新工具不会在 Allegro 运行时自动覆盖当前文件。
 - 下载的安装包必须先关闭 Allegro 再运行。
 - GitHub 网络不稳定时，工具会尝试清单中的备用地址。
+- `CLS_OpenUpdate` 是稳定入口；即使更新模块未预先加载，也会自动补加载或直接启动更新界面。
 
 ---
 
@@ -968,6 +969,7 @@ C:\Cadence\SPB_Data\pcbenv\allegro.ilinit
 
 | 版本 | 内容 |
 | --- | --- |
+| 1.6.15 | 修复其他电脑点击 Update 时提示 `Command not found: CLS_UpdateInstall` |
 | 1.6.14 | 增加覆盖全部菜单工具的详细 Markdown 使用手册 |
 | 1.6.13 | 增加 Align Tool 快捷键 `al`，统一快捷键表和帮助文档 |
 | 1.6.12 | 集成 Align Tool（`zmalign`） |

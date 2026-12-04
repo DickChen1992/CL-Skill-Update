@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.14",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.14.exe?v=df6593a934a60859492b20f2291097c4de9c482cf37c38c1ef5717cdd7eacc9b",
+    "latestVersion":  "1.6.15",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.15.exe?v=d0aabe1b2be96a738e720a8a932db174cd4063a85e06e3978c7112fc975b55fb",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.14.exe?v=df6593a934a60859492b20f2291097c4de9c482cf37c38c1ef5717cdd7eacc9b",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.14/CL-Skill-Setup-1.6.14.exe?v=df6593a934a60859492b20f2291097c4de9c482cf37c38c1ef5717cdd7eacc9b",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.14.exe?v=df6593a934a60859492b20f2291097c4de9c482cf37c38c1ef5717cdd7eacc9b",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.14.exe?v=df6593a934a60859492b20f2291097c4de9c482cf37c38c1ef5717cdd7eacc9b"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.15.exe?v=d0aabe1b2be96a738e720a8a932db174cd4063a85e06e3978c7112fc975b55fb",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.15/CL-Skill-Setup-1.6.15.exe?v=d0aabe1b2be96a738e720a8a932db174cd4063a85e06e3978c7112fc975b55fb",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.15.exe?v=d0aabe1b2be96a738e720a8a932db174cd4063a85e06e3978c7112fc975b55fb",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.15.exe?v=d0aabe1b2be96a738e720a8a932db174cd4063a85e06e3978c7112fc975b55fb"
                     ],
-    "sha256":  "DF6593A934A60859492B20F2291097C4DE9C482CF37C38C1EF5717CDD7EACC9B",
-    "publishedAt":  "2026-12-04T16:16:04.4006460+08:00",
-    "notes":  "Add a detailed Markdown guide covering all CL-Skill menu tools, shortcuts, workflows, checks, and troubleshooting."
+    "sha256":  "D0AABE1B2BE96A738E720A8A932DB174CD4063A85E06E3978C7112FC975B55FB",
+    "publishedAt":  "2026-12-04T16:20:28.5936898+08:00",
+    "notes":  "Fix Update menu on machines where CL-Skill_Update.il was not preloaded; route Update and ud through the stable CLS_OpenUpdate entry with automatic reload and direct UI fallback."
 }
