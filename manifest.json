@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.5",
-    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.5/CL-Skill-Setup-1.6.5.exe",
+    "latestVersion":  "1.6.6",
+    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.6/CL-Skill-Setup-1.6.6.exe",
     "packageUrls":  [
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.5/CL-Skill-Setup-1.6.5.exe",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.5.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.5.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.5.exe"
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.6/CL-Skill-Setup-1.6.6.exe",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.6.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.6.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.6.exe"
                     ],
-    "sha256":  "E92D09EFCF9E2EA12626394AB44100577E210613CDA87DE9A8CAED485CE61189",
-    "publishedAt":  "2026-12-04T09:44:11.4688715+08:00",
-    "notes":  "修复中文菜单乱码；更新检查支持多清单和多下载地址自动切换"
+    "sha256":  "85C858BFBDD26C223AAAAE75309FEB0A8E7E6A59B6A4E2ED1914632E6F8EB889",
+    "publishedAt":  "2026-12-04T09:54:47.2058668+08:00",
+    "notes":  "Restore English menus and add Quick Arrange Comp and Quick Create Dpair"
 }
