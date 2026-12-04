@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.6",
-    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.6/CL-Skill-Setup-1.6.6.exe",
+    "latestVersion":  "1.6.7",
+    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.7/CL-Skill-Setup-1.6.7.exe",
     "packageUrls":  [
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.6/CL-Skill-Setup-1.6.6.exe",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.6.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.6.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.6.exe"
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.7/CL-Skill-Setup-1.6.7.exe",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.7.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.7.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.7.exe"
                     ],
-    "sha256":  "85C858BFBDD26C223AAAAE75309FEB0A8E7E6A59B6A4E2ED1914632E6F8EB889",
-    "publishedAt":  "2026-12-04T09:54:47.2058668+08:00",
-    "notes":  "Restore English menus and add Quick Arrange Comp and Quick Create Dpair"
+    "sha256":  "3045706B718AA187035292F7829BFB39CB0CE263F4465D1499A4AEF731C4AF73",
+    "publishedAt":  "2026-12-04T10:01:21.9547745+08:00",
+    "notes":  "Remove legacy MY_Skill menus and keep the Allegro menu bar clean"
 }
