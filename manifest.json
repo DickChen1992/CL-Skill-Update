@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.2",
-    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.2.exe",
+    "latestVersion":  "1.6.3",
+    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.3.exe",
     "packageUrls":  [
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.2.exe",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.2/CL-Skill-Setup-1.6.2.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.2.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.2.exe"
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.3.exe",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.3/CL-Skill-Setup-1.6.3.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.3.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.3.exe"
                     ],
-    "sha256":  "087A8977700376F8E4A786E67C635551EA602FB052BB2F01E30E3B192E2F8E6A",
-    "publishedAt":  "2026-12-04T09:27:07.5509713+08:00",
-    "notes":  "Package tested silk adjustment with 0402 font, unified rotation, and silk-frame centering."
+    "sha256":  "C65F8D0B49A6874E9CDFAE0F5361E1D91B43DD2287BDE1FB1BD4D464D10F5146",
+    "publishedAt":  "2026-12-04T09:36:06.2094103+08:00",
+    "notes":  "Convert all CL-Skill menu labels to Chinese."
 }
