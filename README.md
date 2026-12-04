@@ -16,6 +16,7 @@
 | `dx` | Delete Xnet |
 | `sk` | Auto Adjust Silkscreen |
 | `ud` | Update |
+| `bd` | Baidu Pan Download |
 | `hp` | Help |
 
 # CL-Skill GitHub 在线升级

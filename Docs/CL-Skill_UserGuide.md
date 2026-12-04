@@ -1,7 +1,7 @@
 # CL-Skill 详细使用手册
 
 适用环境：Allegro PCB Editor 16.6  
-适用版本：CL-Skill 1.6.16 及以上  
+适用版本：CL-Skill 1.6.17 及以上  
 菜单位置：`CL-Skill`
 
 > 安装、升级或新增 Skill 后，请完全退出 Allegro 再重新启动，使菜单、快捷键和命令重新加载。
@@ -30,7 +30,8 @@
 20. [Update](#18-update)
 21. [Help](#19-help)
 22. [Uninstall CL-Skill](#20-uninstall-cl-skill)
-23. [高级命令与故障排查](#高级命令与故障排查)
+23. [Baidu Pan Download](#21-baidu-pan-download)
+24. [高级命令与故障排查](#高级命令与故障排查)
 
 ---
 
@@ -85,6 +86,7 @@ C:\Cadence\SPB_Data\pcbenv\PanelLib
 | `sk` | Auto Adjust Silkscreen | `CLS_AutoSilk` | 统一并居中丝印字符 |
 | `rp` | Rename Pin Number | `CLS_RenamePinNumber` / `rpn` | 重命名封装引脚号 |
 | `ud` | Update | `CLS_OpenUpdate` | 检查并下载在线升级包 |
+| `bd` | Baidu Pan Download | `CLS_OpenBaiduDownload` | 打开百度网盘备用下载 |
 | `hp` | Help | `CLS_Help` | 打开用户手册 |
 | `un` | Uninstall CL-Skill | `CLS_Uninstall` | 卸载 CL-Skill |
 
@@ -826,6 +828,7 @@ DP_<第一条网络名>
 - GitHub 网络不稳定时，工具会尝试清单中的备用地址。
 - `CLS_OpenUpdate` 是稳定入口；会自动搜索常见安装目录并直接启动更新界面。
 - 如果更新脚本确实缺失，工具会打开最新版下载页，避免更新入口完全不可用。
+- GitHub 检查失败时，更新窗口会提示改用百度网盘下载。
 
 ---
 
@@ -885,6 +888,50 @@ C:\Cadence\SPB_Data\CL-Skill\Docs\CL-Skill_UserGuide.md
 - 已生成的设计内容、`MyColor.il` 和历史输出文件不会自动视为备份。
 - 如果还需要升级，应优先使用 Update，不要先卸载。
 - 卸载脚本可能保留 Backups 目录，确认后再手工清理。
+
+---
+
+## 21. Baidu Pan Download
+
+**菜单：** `CL-Skill > Other > Baidu Pan Download`  
+**快捷键：** `bd`  
+**命令：** `CLS_OpenBaiduDownload`
+
+### 用途
+
+当 GitHub、Pages、jsDelivr 或 raw 地址访问不稳定时，使用百度网盘作为备用下载渠道。
+
+### 分享信息
+
+```text
+链接：https://pan.baidu.com/s/11xOhHlKgbLJ01B9xi23ejQ
+提取码：yarx
+```
+
+### 操作步骤
+
+1. 输入 `bd`，或点击 `CL-Skill > Other > Baidu Pan Download`。
+2. 工具会把提取码 `yarx` 自动写入剪贴板，并打开百度网盘共享页面。
+3. 登录百度网盘。
+4. 输入或粘贴提取码 `yarx`。
+5. 进入 `CL Skill` 文件夹。
+6. 下载版本号最新的 `CL-Skill-Setup-x.y.z.exe`。
+7. 关闭 Allegro。
+8. 运行安装程序，完成后重新启动 Allegro。
+
+### 使用场景
+
+- GitHub Release 下载失败。
+- GitHub Raw、Pages 或 jsDelivr 无法访问。
+- 自动更新脚本缺失，但网盘仍可正常访问。
+- 需要把离线安装包转给其他电脑。
+
+### 注意
+
+- 网盘中的版本可能与在线清单发布时间略有延迟，以文件名中的版本号为准。
+- 安装前建议核对分享文件夹中的版本和 SHA256。
+- 百度网盘链接或提取码失效时，需要重新生成分享链接并更新
+  `Shortcuts\CL-Skill_Shortcuts.il` 和本手册。
 
 ---
 
@@ -970,6 +1017,7 @@ C:\Cadence\SPB_Data\pcbenv\allegro.ilinit
 
 | 版本 | 内容 |
 | --- | --- |
+| 1.6.17 | 修复 Update 提示参数错误，新增百度网盘备用下载和快捷键 `bd` |
 | 1.6.16 | 修复 Update 脚本路径定位失败，并增加最新版下载页兜底 |
 | 1.6.15 | 修复其他电脑点击 Update 时提示 `Command not found: CLS_UpdateInstall` |
 | 1.6.14 | 增加覆盖全部菜单工具的详细 Markdown 使用手册 |

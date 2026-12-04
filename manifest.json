@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.16",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.16.exe?v=271cb48f1a96bc843c3021df9196ee9db104e82295ddff87a63b07b21eb74eda",
+    "latestVersion":  "1.6.17",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.17.exe?v=e70836f616a59f6d0a0a20d3506dd8cab3e660d66f626c9d710ca0b847db86ab",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.16.exe?v=271cb48f1a96bc843c3021df9196ee9db104e82295ddff87a63b07b21eb74eda",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.16/CL-Skill-Setup-1.6.16.exe?v=271cb48f1a96bc843c3021df9196ee9db104e82295ddff87a63b07b21eb74eda",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.16.exe?v=271cb48f1a96bc843c3021df9196ee9db104e82295ddff87a63b07b21eb74eda",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.16.exe?v=271cb48f1a96bc843c3021df9196ee9db104e82295ddff87a63b07b21eb74eda"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.17.exe?v=e70836f616a59f6d0a0a20d3506dd8cab3e660d66f626c9d710ca0b847db86ab",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.17/CL-Skill-Setup-1.6.17.exe?v=e70836f616a59f6d0a0a20d3506dd8cab3e660d66f626c9d710ca0b847db86ab",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.17.exe?v=e70836f616a59f6d0a0a20d3506dd8cab3e660d66f626c9d710ca0b847db86ab",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.17.exe?v=e70836f616a59f6d0a0a20d3506dd8cab3e660d66f626c9d710ca0b847db86ab"
                     ],
-    "sha256":  "271CB48F1A96BC843C3021DF9196EE9DB104E82295DDFF87A63B07B21EB74EDA",
-    "publishedAt":  "2026-12-04T16:28:05.4041714+08:00",
-    "notes":  "Fix Update component path detection across installation directories and add a latest-release browser fallback when updater scripts are missing."
+    "sha256":  "E70836F616A59F6D0A0A20D3506DD8CAB3E660D66F626C9D710CA0B847DB86AB",
+    "publishedAt":  "2026-12-04T16:57:07.2056542+08:00",
+    "notes":  "Fix Update confirmation argument error and add Baidu Pan as a secondary download method with menu command bd and automatic extraction-code copy."
 }

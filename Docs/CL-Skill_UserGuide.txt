@@ -30,12 +30,13 @@ qd       Quick Create Dpair          qdp
 sk       Auto Adjust Silkscreen      CLS_AutoSilk
 rp       Rename Pin Number           CLS_RenamePinNumber
 ud       Update                      CLS_OpenUpdate
+bd       Baidu Pan Download          CLS_OpenBaiduDownload
 hp       Help                        CLS_Help
 un       Uninstall CL-Skill          CLS_Uninstall
 
 快捷键说明：
 1. 快捷键统一为小写字母，在 PCB 画布中直接输入。
-2. 原有快捷键保持不变，本次只新增 Align Tool 的 al。
+2. 原有快捷键保持不变；新增 Align Tool 的 al 和百度网盘下载的 bd。
 3. rp 只在封装/符号编辑器中执行；在 PCB Editor 中运行会给出提示。
 4. 如果快捷键与个人环境中的其他 Skill 冲突，可在以下文件中修改：
    CL-Skill\Shortcuts\CL-Skill_Shortcuts.il
@@ -118,16 +119,22 @@ un       Uninstall CL-Skill          CLS_Uninstall
 1. Update（ud）
    菜单路径：CL-Skill > Other > Update
    稳定入口为 CLS_OpenUpdate；会自动搜索常见安装目录并启动更新界面。
-   如果更新脚本缺失，会自动打开最新版下载页。
+   如果更新脚本缺失或 GitHub 检查失败，会改用百度网盘下载。
    检查 GitHub 在线清单并下载最新安装程序。
    下载完成后先校验 SHA256，再保存到 CL-Skill\Downloads。
    请关闭 Allegro 后运行下载的安装程序，安装完成再重新启动 Allegro。
 
-2. Help（hp）
+2. Baidu Pan Download（bd）
+   菜单路径：CL-Skill > Other > Baidu Pan Download
+   链接：https://pan.baidu.com/s/11xOhHlKgbLJ01B9xi23ejQ
+   提取码：yarx
+   工具会自动复制提取码并打开百度网盘共享页面。
+
+3. Help（hp）
    菜单路径：CL-Skill > Other > Help
    打开本用户手册。
 
-3. Uninstall CL-Skill（un）
+4. Uninstall CL-Skill（un）
    菜单路径：CL-Skill > Other > Uninstall CL-Skill
    删除 CL-Skill 文件及 Allegro 启动加载配置。执行后重新启动 Allegro。
 
@@ -158,7 +165,7 @@ un       Uninstall CL-Skill          CLS_Uninstall
 3. 安装、升级、增加 Align Tool 后都需要重新启动 Allegro。
 4. 如果菜单存在但快捷键无效，优先检查 CL-Skill_Shortcuts.il 是否加载，
    并确认快捷键没有被其他 Skill 覆盖。
-5. 如果 Help 窗口提示手册缺失，请重新安装 CL-Skill 1.6.16 或更高版本。
+5. 如果 Help 窗口提示手册缺失，请重新安装 CL-Skill 1.6.17 或更高版本。
 
 
 文件位置
@@ -171,6 +178,7 @@ un       Uninstall CL-Skill          CLS_Uninstall
 
 用户手册：
    C:\Cadence\SPB_Data\CL-Skill\Docs\CL-Skill_UserGuide.txt
+   C:\Cadence\SPB_Data\CL-Skill\Docs\CL-Skill_UserGuide.md
 
 Allegro 启动配置：
    C:\Cadence\SPB_Data\pcbenv\allegro.ilinit
