@@ -98,15 +98,40 @@ function Install-Payload {
 
         $pcbEnv = Split-Path -Parent $DestinationRoot
         $initFile = Join-Path $pcbEnv "allegro.ilinit"
-        $updateLoader = 'errset(load("C:/Cadence/SPB_Data/CL-Skill/Updater/CL-Skill_Update.il") "clskill-update")'
         if (Test-Path -LiteralPath $initFile -PathType Leaf) {
             $initText = Get-Content -LiteralPath $initFile -Raw
-            if ($initText -notmatch [regex]::Escape("Updater/CL-Skill_Update.il")) {
-                [IO.File]::AppendAllText(
-                    $initFile,
-                    "`r`n$updateLoader`r`n",
-                    [Text.Encoding]::ASCII
-                )
+            $skillRootForward = $DestinationRoot.Replace("\", "/").TrimEnd("/")
+            $loaders = @(
+                @{
+                    Marker = "QuickArrangeComponents/quick_arrange_components.il"
+                    Line = (
+                        'errset(load("' + $skillRootForward +
+                        '/QuickArrangeComponents/quick_arrange_components.il") "clskill-qac")'
+                    )
+                },
+                @{
+                    Marker = "QuickDiffpair/quick_diffpair.il"
+                    Line = (
+                        'errset(load("' + $skillRootForward +
+                        '/QuickDiffpair/quick_diffpair.il") "clskill-qdp")'
+                    )
+                },
+                @{
+                    Marker = "Updater/CL-Skill_Update.il"
+                    Line = (
+                        'errset(load("' + $skillRootForward +
+                        '/Updater/CL-Skill_Update.il") "clskill-update")'
+                    )
+                }
+            )
+            foreach ($loader in $loaders) {
+                if ($initText -notmatch [regex]::Escape($loader.Marker)) {
+                    [IO.File]::AppendAllText(
+                        $initFile,
+                        "`r`n$($loader.Line)`r`n",
+                        [Text.Encoding]::ASCII
+                    )
+                }
             }
         }
 
