@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.5.2",
-    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.5.2.exe",
+    "latestVersion":  "1.6.0",
+    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.0.exe",
     "packageUrls":  [
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.5.2.exe",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.5.2/CL-Skill-Setup-1.5.2.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.5.2.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.5.2.exe"
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.0.exe",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.0/CL-Skill-Setup-1.6.0.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.0.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.0.exe"
                     ],
-    "sha256":  "A7CA2412E54D4C6E194F232D17AEA163636F3070B85E0E83376977F6BD086EC6",
-    "publishedAt":  "2026-12-04T00:37:43.1806244+08:00",
-    "notes":  "Remove the experimental Check List feature."
+    "sha256":  "5709A2E04BDD70B67476971311356189C9807C77259AD1AB67CE077D4D4374F9",
+    "publishedAt":  "2026-12-04T08:53:51.4674472+08:00",
+    "notes":  "Add one-click Auto Silk for 0402 text block and center labels."
 }

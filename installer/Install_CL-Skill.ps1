@@ -43,6 +43,7 @@ function Install-Payload {
         foreach ($requiredFile in @(
             "CL-Skill_Paths.il",
             "AutoArtwork\CL-Skill_Menu.il",
+            "SilkAdjust\CL-Skill_AutoSilk.il",
             "Updater\CL-Skill_Updater.ps1",
             "Updater\CL-Skill_UpdateUI.ps1",
             "Updater\CL-Skill_HelpUI.ps1"
