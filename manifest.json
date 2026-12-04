@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
     "latestVersion":  "1.6.11",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/b3f5e899519c3ac3fa594c110550ab78427995c1/packages/CL-Skill-Setup-1.6.11.exe",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=1097d6153963edde8088a772138a490c6a95e90166af1cd6fe814f30f29e3d14",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/b3f5e899519c3ac3fa594c110550ab78427995c1/packages/CL-Skill-Setup-1.6.11.exe",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.11/CL-Skill-Setup-1.6.11.exe?v=d6a885e8b138ec35790b0e5238a92a933ad1a6be688c6b5674d7468918531aa6",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.11.exe?v=d6a885e8b138ec35790b0e5238a92a933ad1a6be688c6b5674d7468918531aa6",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@b3f5e899519c3ac3fa594c110550ab78427995c1/packages/CL-Skill-Setup-1.6.11.exe"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=1097d6153963edde8088a772138a490c6a95e90166af1cd6fe814f30f29e3d14",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.11/CL-Skill-Setup-1.6.11.exe?v=1097d6153963edde8088a772138a490c6a95e90166af1cd6fe814f30f29e3d14",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.11.exe?v=1097d6153963edde8088a772138a490c6a95e90166af1cd6fe814f30f29e3d14",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.11.exe?v=1097d6153963edde8088a772138a490c6a95e90166af1cd6fe814f30f29e3d14"
                     ],
-    "sha256":  "D6A885E8B138EC35790B0E5238A92A933AD1A6BE688C6B5674D7468918531AA6",
-    "publishedAt":  "2026-12-04T14:20:32.7011168+08:00",
-    "notes":  "Add XnetPro: run XnetPro, select two-pin series components, then right-click Done. Includes online updater and existing CL-Skill tools."
+    "sha256":  "1097D6153963EDDE8088A772138A490C6A95E90166AF1CD6FE814F30F29E3D14",
+    "publishedAt":  "2026-12-04T14:39:15.8928705+08:00",
+    "notes":  "Creat Xnet: continuous component selection, right-click Done to create Xnets and end. Commands: CreatXnet, Creat Xnet, cx; menu: CL-Skill \u003e Creat Xnet."
 }
