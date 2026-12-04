@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.18",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.18.exe?v=0daf891d5ba82d13f01a1a65256b8959213d08ca68f191ef03ec6812e5a08970",
+    "latestVersion":  "1.6.19",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.19.exe?v=28c9874ba2422d01309bb844967acdf37172eba7876a52ecccf532926938e9cb",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.18.exe?v=0daf891d5ba82d13f01a1a65256b8959213d08ca68f191ef03ec6812e5a08970",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.18/CL-Skill-Setup-1.6.18.exe?v=0daf891d5ba82d13f01a1a65256b8959213d08ca68f191ef03ec6812e5a08970",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.18.exe?v=0daf891d5ba82d13f01a1a65256b8959213d08ca68f191ef03ec6812e5a08970",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.18.exe?v=0daf891d5ba82d13f01a1a65256b8959213d08ca68f191ef03ec6812e5a08970"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.19.exe?v=28c9874ba2422d01309bb844967acdf37172eba7876a52ecccf532926938e9cb",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.19/CL-Skill-Setup-1.6.19.exe?v=28c9874ba2422d01309bb844967acdf37172eba7876a52ecccf532926938e9cb",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.19.exe?v=28c9874ba2422d01309bb844967acdf37172eba7876a52ecccf532926938e9cb",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.19.exe?v=28c9874ba2422d01309bb844967acdf37172eba7876a52ecccf532926938e9cb"
                     ],
-    "sha256":  "0DAF891D5BA82D13F01A1A65256B8959213D08CA68F191EF03EC6812E5A08970",
-    "publishedAt":  "2026-12-04T17:18:52.3446548+08:00",
-    "notes":  "Add menu-level self-healing loaders and stable command wrappers for Creat Xnet, Delete Xnet, Quick Arrange, Quick Dpair, and Auto Adjust Silkscreen."
+    "sha256":  "28C9874BA2422D01309BB844967ACDF37172EBA7876A52ECCCF532926938E9CB",
+    "publishedAt":  "2026-12-04T17:34:41.2248335+08:00",
+    "notes":  "Invoke self-healed tool functions directly instead of shell forwarding and search multiple CL-Skill install roots for the five affected tools."
 }
