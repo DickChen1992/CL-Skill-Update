@@ -1,7 +1,7 @@
 # CL-Skill 详细使用手册
 
 适用环境：Allegro PCB Editor 16.6  
-适用版本：CL-Skill 1.6.17 及以上  
+适用版本：CL-Skill 1.6.18 及以上  
 菜单位置：`CL-Skill`
 
 > 安装、升级或新增 Skill 后，请完全退出 Allegro 再重新启动，使菜单、快捷键和命令重新加载。
@@ -62,6 +62,12 @@ C:\Cadence\SPB_Data\pcbenv\allegro.ilinit
 C:\Cadence\SPB_Data\pcbenv\PanelLib
 ```
 
+### 自动加载保护
+
+菜单加载时会检查 Xnet、Delete Xnet、Quick Arrange、Quick Dpair 和
+Auto Adjust Silkscreen 的底层函数。发现缺失时会自动补加载对应文件，
+避免出现 `Command not found`。
+
 ---
 
 ## 快捷键与命令总表
@@ -79,11 +85,11 @@ C:\Cadence\SPB_Data\pcbenv\PanelLib
 | `os` | Create Outline Shape | `outline_shape_create` | 创建板框 Shape |
 | `pa` | Create Panel Artwork | `CLS_CreatePanelArtwork` | 创建拼板 Artwork |
 | `qw` | Quick Cline Window | `qcw` | 根据 Cline 创建阻焊开窗 |
-| `cx` | Creat Xnet | `CreatXnet` / `Creat Xnet` | 连续创建 Xnet |
-| `dx` | Delete Xnet | `DeleteXnet` / `Delete Xnet` | 连续删除 Xnet |
-| `qr` | Quick Arrange Comp | `qac` | 快速分组排列元件 |
-| `qd` | Quick Create Dpair | `qdp` | 快速创建差分对 |
-| `sk` | Auto Adjust Silkscreen | `CLS_AutoSilk` | 统一并居中丝印字符 |
+| `cx` | Creat Xnet | `CLS_OpenCreatXnet` | 连续创建 Xnet |
+| `dx` | Delete Xnet | `CLS_OpenDeleteXnet` | 连续删除 Xnet |
+| `qr` | Quick Arrange Comp | `CLS_OpenQuickArrange` | 快速分组排列元件 |
+| `qd` | Quick Create Dpair | `CLS_OpenQuickDpair` | 快速创建差分对 |
+| `sk` | Auto Adjust Silkscreen | `CLS_OpenAutoSilk` | 统一并居中丝印字符 |
 | `rp` | Rename Pin Number | `CLS_RenamePinNumber` / `rpn` | 重命名封装引脚号 |
 | `ud` | Update | `CLS_OpenUpdate` | 检查并下载在线升级包 |
 | `bd` | Baidu Pan Download | `CLS_OpenBaiduDownload` | 打开百度网盘备用下载 |
@@ -520,7 +526,7 @@ expansion
 
 **菜单：** `CL-Skill > Creat Xnet`  
 **快捷键：** `cx`  
-**命令：** `CreatXnet`、`Creat Xnet` 或 `XnetPro`
+**命令：** `CLS_OpenCreatXnet`；底层命令 `CreatXnet`、`Creat Xnet` 或 `XnetPro`
 
 ### 用途
 
@@ -563,7 +569,7 @@ expansion
 
 **菜单：** `CL-Skill > Delete Xnet`  
 **快捷键：** `dx`  
-**命令：** `DeleteXnet` 或 `Delete Xnet`
+**命令：** `CLS_OpenDeleteXnet`；底层命令 `DeleteXnet` 或 `Delete Xnet`
 
 ### 用途
 
@@ -599,7 +605,7 @@ DEFAULT_SIGNAL_MODEL
 
 **菜单：** `CL-Skill > Quick Arrange Comp`  
 **快捷键：** `qr`  
-**命令：** `qac`
+**命令：** `CLS_OpenQuickArrange`；底层命令 `qac`
 
 ### 用途
 
@@ -648,7 +654,7 @@ DEFAULT_SIGNAL_MODEL
 
 **菜单：** `CL-Skill > Quick Create Dpair`  
 **快捷键：** `qd`  
-**命令：** `qdp`
+**命令：** `CLS_OpenQuickDpair`；底层命令 `qdp`
 
 ### 用途
 
@@ -692,7 +698,7 @@ DP_<第一条网络名>
 
 **菜单：** `CL-Skill > Auto Adjust Silkscreen`  
 **快捷键：** `sk`  
-**命令：** `CLS_AutoSilk`
+**命令：** `CLS_OpenAutoSilk`；底层命令 `CLS_AutoSilk`
 
 ### 用途
 
@@ -1017,6 +1023,7 @@ C:\Cadence\SPB_Data\pcbenv\allegro.ilinit
 
 | 版本 | 内容 |
 | --- | --- |
+| 1.6.18 | 菜单自动补加载 Xnet、快速排列、差分对和丝印模块，修复其他电脑 `Command not found` |
 | 1.6.17 | 修复 Update 提示参数错误，新增百度网盘备用下载和快捷键 `bd` |
 | 1.6.16 | 修复 Update 脚本路径定位失败，并增加最新版下载页兜底 |
 | 1.6.15 | 修复其他电脑点击 Update 时提示 `Command not found: CLS_UpdateInstall` |

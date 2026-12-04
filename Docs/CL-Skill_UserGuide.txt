@@ -23,11 +23,11 @@ xc       Cline Cut                   cline_segs_cut
 os       Create Outline Shape        outline_shape_create
 pa       Create Panel Artwork        CLS_CreatePanelArtwork
 qw       Quick Cline Window          qcw
-cx       Creat Xnet                  CreatXnet
-dx       Delete Xnet                 DeleteXnet
-qr       Quick Arrange Comp          qac
-qd       Quick Create Dpair          qdp
-sk       Auto Adjust Silkscreen      CLS_AutoSilk
+cx       Creat Xnet                  CLS_OpenCreatXnet
+dx       Delete Xnet                 CLS_OpenDeleteXnet
+qr       Quick Arrange Comp          CLS_OpenQuickArrange
+qd       Quick Create Dpair          CLS_OpenQuickDpair
+sk       Auto Adjust Silkscreen      CLS_OpenAutoSilk
 rp       Rename Pin Number           CLS_RenamePinNumber
 ud       Update                      CLS_OpenUpdate
 bd       Baidu Pan Download          CLS_OpenBaiduDownload
@@ -40,6 +40,8 @@ un       Uninstall CL-Skill          CLS_Uninstall
 3. rp 只在封装/符号编辑器中执行；在 PCB Editor 中运行会给出提示。
 4. 如果快捷键与个人环境中的其他 Skill 冲突，可在以下文件中修改：
    CL-Skill\Shortcuts\CL-Skill_Shortcuts.il
+5. 菜单会自动检查并补加载 Xnet、快速排列、差分对和丝印模块，
+   即使其他电脑的 allegro.ilinit 不完整，也不会直接出现 Command not found。
 
 
 菜单功能说明
@@ -165,7 +167,7 @@ un       Uninstall CL-Skill          CLS_Uninstall
 3. 安装、升级、增加 Align Tool 后都需要重新启动 Allegro。
 4. 如果菜单存在但快捷键无效，优先检查 CL-Skill_Shortcuts.il 是否加载，
    并确认快捷键没有被其他 Skill 覆盖。
-5. 如果 Help 窗口提示手册缺失，请重新安装 CL-Skill 1.6.17 或更高版本。
+5. 如果 Help 窗口提示手册缺失，请重新安装 CL-Skill 1.6.18 或更高版本。
 
 
 文件位置

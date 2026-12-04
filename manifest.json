@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.17",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.17.exe?v=e70836f616a59f6d0a0a20d3506dd8cab3e660d66f626c9d710ca0b847db86ab",
+    "latestVersion":  "1.6.18",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.18.exe?v=0daf891d5ba82d13f01a1a65256b8959213d08ca68f191ef03ec6812e5a08970",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.17.exe?v=e70836f616a59f6d0a0a20d3506dd8cab3e660d66f626c9d710ca0b847db86ab",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.17/CL-Skill-Setup-1.6.17.exe?v=e70836f616a59f6d0a0a20d3506dd8cab3e660d66f626c9d710ca0b847db86ab",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.17.exe?v=e70836f616a59f6d0a0a20d3506dd8cab3e660d66f626c9d710ca0b847db86ab",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.17.exe?v=e70836f616a59f6d0a0a20d3506dd8cab3e660d66f626c9d710ca0b847db86ab"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.18.exe?v=0daf891d5ba82d13f01a1a65256b8959213d08ca68f191ef03ec6812e5a08970",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.18/CL-Skill-Setup-1.6.18.exe?v=0daf891d5ba82d13f01a1a65256b8959213d08ca68f191ef03ec6812e5a08970",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.18.exe?v=0daf891d5ba82d13f01a1a65256b8959213d08ca68f191ef03ec6812e5a08970",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.18.exe?v=0daf891d5ba82d13f01a1a65256b8959213d08ca68f191ef03ec6812e5a08970"
                     ],
-    "sha256":  "E70836F616A59F6D0A0A20D3506DD8CAB3E660D66F626C9D710CA0B847DB86AB",
-    "publishedAt":  "2026-12-04T16:57:07.2056542+08:00",
-    "notes":  "Fix Update confirmation argument error and add Baidu Pan as a secondary download method with menu command bd and automatic extraction-code copy."
+    "sha256":  "0DAF891D5BA82D13F01A1A65256B8959213D08CA68F191EF03EC6812E5A08970",
+    "publishedAt":  "2026-12-04T17:18:52.3446548+08:00",
+    "notes":  "Add menu-level self-healing loaders and stable command wrappers for Creat Xnet, Delete Xnet, Quick Arrange, Quick Dpair, and Auto Adjust Silkscreen."
 }

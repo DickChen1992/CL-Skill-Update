@@ -129,6 +129,13 @@ function Install-Payload {
                     )
                 },
                 @{
+                    Marker = "SilkAdjust/CL-Skill_SilkAdjust.il"
+                    Line = (
+                        'errset(load("' + $skillRootForward +
+                        '/SilkAdjust/CL-Skill_SilkAdjust.il") "clskill-autosilk")'
+                    )
+                },
+                @{
                     Marker = "AlignTool/Align_Tool.zsking"
                     Line = (
                         'when(errset(loadi("' + $skillRootForward +
