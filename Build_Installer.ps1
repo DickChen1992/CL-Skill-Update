@@ -133,12 +133,14 @@ SourceFiles0=$buildRoot\
 
     $packageUrls = New-Object System.Collections.Generic.List[string]
     if ($owner -and $repo) {
-        $packageUrls.Add(
-            "https://$($owner.ToLower()).github.io/$repo/packages/$installerName"
-        )
-        $packageUrls.Add(
+        $releaseUrl = (
             "https://github.com/$owner/$repo/releases/download/v$Version/$installerName"
         )
+        $pageUrl = (
+            "https://$($owner.ToLower()).github.io/$repo/packages/$installerName"
+        )
+        $packageUrls.Add($releaseUrl)
+        $packageUrls.Add($pageUrl)
         $packageUrls.Add(
             "https://cdn.jsdelivr.net/gh/$owner/$repo@main/packages/$installerName"
         )
