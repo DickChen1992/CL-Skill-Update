@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.13",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.13.exe?v=071a0633b7a8494af7d83a5a018f2b768583ce74676412d0212e2393370da11b",
+    "latestVersion":  "1.6.14",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.14.exe?v=df6593a934a60859492b20f2291097c4de9c482cf37c38c1ef5717cdd7eacc9b",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.13.exe?v=071a0633b7a8494af7d83a5a018f2b768583ce74676412d0212e2393370da11b",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.13/CL-Skill-Setup-1.6.13.exe?v=071a0633b7a8494af7d83a5a018f2b768583ce74676412d0212e2393370da11b",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.13.exe?v=071a0633b7a8494af7d83a5a018f2b768583ce74676412d0212e2393370da11b",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.13.exe?v=071a0633b7a8494af7d83a5a018f2b768583ce74676412d0212e2393370da11b"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.14.exe?v=df6593a934a60859492b20f2291097c4de9c482cf37c38c1ef5717cdd7eacc9b",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.14/CL-Skill-Setup-1.6.14.exe?v=df6593a934a60859492b20f2291097c4de9c482cf37c38c1ef5717cdd7eacc9b",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.14.exe?v=df6593a934a60859492b20f2291097c4de9c482cf37c38c1ef5717cdd7eacc9b",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.14.exe?v=df6593a934a60859492b20f2291097c4de9c482cf37c38c1ef5717cdd7eacc9b"
                     ],
-    "sha256":  "071A0633B7A8494AF7D83A5A018F2B768583CE74676412D0212E2393370DA11B",
-    "publishedAt":  "2026-12-04T16:03:55.4904740+08:00",
-    "notes":  "Add Align Tool shortcut al and unify the complete shortcut table and user guide in the in-app Help window."
+    "sha256":  "DF6593A934A60859492B20F2291097C4DE9C482CF37C38C1EF5717CDD7EACC9B",
+    "publishedAt":  "2026-12-04T16:16:04.4006460+08:00",
+    "notes":  "Add a detailed Markdown guide covering all CL-Skill menu tools, shortcuts, workflows, checks, and troubleshooting."
 }

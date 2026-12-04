@@ -2,6 +2,8 @@
 
 完整用户手册：[Docs/CL-Skill_UserGuide.txt](Docs/CL-Skill_UserGuide.txt)
 
+详细 Markdown 手册：[Docs/CL-Skill_UserGuide.md](Docs/CL-Skill_UserGuide.md)
+
 手册包含全部菜单命令、快捷键、操作流程、在线升级和故障排查说明。
 在 Allegro 中可通过 `CL-Skill > Other > Help` 或快捷键 `hp` 打开。
 
