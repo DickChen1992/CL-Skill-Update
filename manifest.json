@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.19",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.19.exe?v=28c9874ba2422d01309bb844967acdf37172eba7876a52ecccf532926938e9cb",
+    "latestVersion":  "1.6.20",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.20.exe?v=630564870533b4c71f1c0b08a063dd909d8039e8b957fb2844f11516c352a338",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.19.exe?v=28c9874ba2422d01309bb844967acdf37172eba7876a52ecccf532926938e9cb",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.19/CL-Skill-Setup-1.6.19.exe?v=28c9874ba2422d01309bb844967acdf37172eba7876a52ecccf532926938e9cb",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.19.exe?v=28c9874ba2422d01309bb844967acdf37172eba7876a52ecccf532926938e9cb",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.19.exe?v=28c9874ba2422d01309bb844967acdf37172eba7876a52ecccf532926938e9cb"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.20.exe?v=630564870533b4c71f1c0b08a063dd909d8039e8b957fb2844f11516c352a338",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.20/CL-Skill-Setup-1.6.20.exe?v=630564870533b4c71f1c0b08a063dd909d8039e8b957fb2844f11516c352a338",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.20.exe?v=630564870533b4c71f1c0b08a063dd909d8039e8b957fb2844f11516c352a338",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.20.exe?v=630564870533b4c71f1c0b08a063dd909d8039e8b957fb2844f11516c352a338"
                     ],
-    "sha256":  "28C9874BA2422D01309BB844967ACDF37172EBA7876A52ECCCF532926938E9CB",
-    "publishedAt":  "2026-12-04T17:34:41.2248335+08:00",
-    "notes":  "Invoke self-healed tool functions directly instead of shell forwarding and search multiple CL-Skill install roots for the five affected tools."
+    "sha256":  "630564870533B4C71F1C0B08A063DD909D8039E8B957FB2844F11516C352A338",
+    "publishedAt":  "2026-12-04T17:47:19.2355863+08:00",
+    "notes":  "Fix interactive skill exit handling. Done, cancel, and empty selection now close popup menus, clear the selection set, exit loops, and call axlFinishEnterFun."
 }

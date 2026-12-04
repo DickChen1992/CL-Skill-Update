@@ -43,6 +43,7 @@ un       Uninstall CL-Skill          CLS_Uninstall
 5. 菜单会自动检查并补加载 Xnet、快速排列、差分对和丝印模块，
    即使其他电脑的 allegro.ilinit 不完整，也不会直接出现 Command not found。
    自 1.6.19 起，菜单直接调用工具函数，不再通过 axlShell 二次转发。
+   自 1.6.20 起，Done、取消和空选择都会清理选择状态并结束命令。
 
 
 菜单功能说明
@@ -168,7 +169,7 @@ un       Uninstall CL-Skill          CLS_Uninstall
 3. 安装、升级、增加 Align Tool 后都需要重新启动 Allegro。
 4. 如果菜单存在但快捷键无效，优先检查 CL-Skill_Shortcuts.il 是否加载，
    并确认快捷键没有被其他 Skill 覆盖。
-5. 如果 Help 窗口提示手册缺失，请重新安装 CL-Skill 1.6.19 或更高版本。
+5. 如果 Help 窗口提示手册缺失，请重新安装 CL-Skill 1.6.20 或更高版本。
 
 
 文件位置
