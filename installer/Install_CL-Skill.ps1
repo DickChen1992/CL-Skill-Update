@@ -45,6 +45,7 @@ function Install-Payload {
             "AutoArtwork\CL-Skill_Menu.il",
             "SilkAdjust\CL-Skill_SilkAdjust.il",
             "XnetPro\XnetPro.il",
+            "DeleteXnet\DeleteXnet.il",
             "Updater\CL-Skill_Updater.ps1",
             "Updater\CL-Skill_UpdateUI.ps1",
             "Updater\CL-Skill_HelpUI.ps1"
@@ -129,6 +130,13 @@ function Install-Payload {
                     Line = (
                         'errset(load("' + $skillRootForward +
                         '/XnetPro/XnetPro.il") "clskill-xnetpro")'
+                    )
+                },
+                @{
+                    Marker = "DeleteXnet/DeleteXnet.il"
+                    Line = (
+                        'errset(load("' + $skillRootForward +
+                        '/DeleteXnet/DeleteXnet.il") "clskill-deletexnet")'
                     )
                 }
             )
