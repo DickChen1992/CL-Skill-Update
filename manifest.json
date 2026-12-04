@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.7",
-    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.7/CL-Skill-Setup-1.6.7.exe",
+    "latestVersion":  "1.6.8",
+    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.8/CL-Skill-Setup-1.6.8.exe",
     "packageUrls":  [
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.7/CL-Skill-Setup-1.6.7.exe",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.7.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.7.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.7.exe"
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.8/CL-Skill-Setup-1.6.8.exe",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.8.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.8.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.8.exe"
                     ],
-    "sha256":  "3045706B718AA187035292F7829BFB39CB0CE263F4465D1499A4AEF731C4AF73",
-    "publishedAt":  "2026-12-04T10:01:21.9547745+08:00",
-    "notes":  "Remove legacy MY_Skill menus and keep the Allegro menu bar clean"
+    "sha256":  "8C9A4FB331E9BEAF2664055D3C72E8D092D1810301DC16D527D53EAC86E6FE01",
+    "publishedAt":  "2026-12-04T10:07:26.2955110+08:00",
+    "notes":  "Show shortcuts for every menu command and document them in Help"
 }
