@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
     "latestVersion":  "1.6.11",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=538a113976e61a6280a5ad042875a21a683ed4be89945d63c4befaabd604d1a0",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=cb72d7f34e657caf98f5a9a1e633815c27c9f1ec03addcc66380de9314cb7a2d",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=538a113976e61a6280a5ad042875a21a683ed4be89945d63c4befaabd604d1a0",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.11/CL-Skill-Setup-1.6.11.exe?v=538a113976e61a6280a5ad042875a21a683ed4be89945d63c4befaabd604d1a0",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.11.exe?v=538a113976e61a6280a5ad042875a21a683ed4be89945d63c4befaabd604d1a0",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.11.exe?v=538a113976e61a6280a5ad042875a21a683ed4be89945d63c4befaabd604d1a0"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=cb72d7f34e657caf98f5a9a1e633815c27c9f1ec03addcc66380de9314cb7a2d",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.11/CL-Skill-Setup-1.6.11.exe?v=cb72d7f34e657caf98f5a9a1e633815c27c9f1ec03addcc66380de9314cb7a2d",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.11.exe?v=cb72d7f34e657caf98f5a9a1e633815c27c9f1ec03addcc66380de9314cb7a2d",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.11.exe?v=cb72d7f34e657caf98f5a9a1e633815c27c9f1ec03addcc66380de9314cb7a2d"
                     ],
-    "sha256":  "538A113976E61A6280A5AD042875A21A683ED4BE89945D63C4BEFAABD604D1A0",
-    "publishedAt":  "2026-12-04T15:26:53.8374652+08:00",
-    "notes":  "Improve Auto Adjust Silkscreen centering: use component body center instead of asymmetric full silk extents and converge placement within 0.01 database units."
+    "sha256":  "CB72D7F34E657CAF98F5A9A1E633815C27C9F1EC03ADDCC66380DE9314CB7A2D",
+    "publishedAt":  "2026-12-04T15:45:03.1038858+08:00",
+    "notes":  "Use Label Tune-compatible Silkscreen outline centering for Auto Adjust Silkscreen, including RefDes and Value labels on top and bottom sides."
 }
