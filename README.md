@@ -1,3 +1,21 @@
+# CL-Skill
+
+完整用户手册：[Docs/CL-Skill_UserGuide.txt](Docs/CL-Skill_UserGuide.txt)
+
+手册包含全部菜单命令、快捷键、操作流程、在线升级和故障排查说明。
+在 Allegro 中可通过 `CL-Skill > Other > Help` 或快捷键 `hp` 打开。
+
+当前快捷入口：
+
+| 快捷键 | 功能 |
+| --- | --- |
+| `al` | Align Tool |
+| `cx` | Creat Xnet |
+| `dx` | Delete Xnet |
+| `sk` | Auto Adjust Silkscreen |
+| `ud` | Update |
+| `hp` | Help |
+
 # CL-Skill GitHub 在线升级
 
 本目录可以直接推送到 GitHub。升级包放在 `packages`，版本清单是

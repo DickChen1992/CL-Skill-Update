@@ -43,6 +43,7 @@ function Install-Payload {
         foreach ($requiredFile in @(
             "CL-Skill_Paths.il",
             "AutoArtwork\CL-Skill_Menu.il",
+            "Docs\CL-Skill_UserGuide.txt",
             "SilkAdjust\CL-Skill_SilkAdjust.il",
             "AlignTool\Align_Tool.zsking",
             "XnetPro\XnetPro.il",
