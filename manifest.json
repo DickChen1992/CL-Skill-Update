@@ -1,10 +1,10 @@
 {
     "product":  "CL-Skill",
     "latestVersion":  "1.6.5",
-    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.5.exe",
+    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.5/CL-Skill-Setup-1.6.5.exe",
     "packageUrls":  [
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.5.exe",
                         "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.5/CL-Skill-Setup-1.6.5.exe",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.5.exe",
                         "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.5.exe",
                         "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.5.exe"
                     ],
