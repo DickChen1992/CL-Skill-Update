@@ -44,6 +44,7 @@ function Install-Payload {
             "CL-Skill_Paths.il",
             "AutoArtwork\CL-Skill_Menu.il",
             "SilkAdjust\CL-Skill_SilkAdjust.il",
+            "AlignTool\Align_Tool.zsking",
             "XnetPro\XnetPro.il",
             "DeleteXnet\DeleteXnet.il",
             "Updater\CL-Skill_Updater.ps1",
@@ -123,6 +124,14 @@ function Install-Payload {
                     Line = (
                         'errset(load("' + $skillRootForward +
                         '/Updater/CL-Skill_Update.il") "clskill-update")'
+                    )
+                },
+                @{
+                    Marker = "AlignTool/Align_Tool.zsking"
+                    Line = (
+                        'when(errset(loadi("' + $skillRootForward +
+                        '/AlignTool/Align_Tool.zsking" "zsking") "clskill-aligntool")' +
+                        ' CLS_AlignToolLoaded = t)'
                     )
                 },
                 @{

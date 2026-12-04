@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.11",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=cb72d7f34e657caf98f5a9a1e633815c27c9f1ec03addcc66380de9314cb7a2d",
+    "latestVersion":  "1.6.12",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.12.exe?v=dd4728cda2d7fad7ebaceb85b7f66d149cf2f2c300aa2d5b6ccca35b0d699a85",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=cb72d7f34e657caf98f5a9a1e633815c27c9f1ec03addcc66380de9314cb7a2d",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.11/CL-Skill-Setup-1.6.11.exe?v=cb72d7f34e657caf98f5a9a1e633815c27c9f1ec03addcc66380de9314cb7a2d",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.11.exe?v=cb72d7f34e657caf98f5a9a1e633815c27c9f1ec03addcc66380de9314cb7a2d",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.11.exe?v=cb72d7f34e657caf98f5a9a1e633815c27c9f1ec03addcc66380de9314cb7a2d"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.12.exe?v=dd4728cda2d7fad7ebaceb85b7f66d149cf2f2c300aa2d5b6ccca35b0d699a85",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.12/CL-Skill-Setup-1.6.12.exe?v=dd4728cda2d7fad7ebaceb85b7f66d149cf2f2c300aa2d5b6ccca35b0d699a85",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.12.exe?v=dd4728cda2d7fad7ebaceb85b7f66d149cf2f2c300aa2d5b6ccca35b0d699a85",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.12.exe?v=dd4728cda2d7fad7ebaceb85b7f66d149cf2f2c300aa2d5b6ccca35b0d699a85"
                     ],
-    "sha256":  "CB72D7F34E657CAF98F5A9A1E633815C27C9F1EC03ADDCC66380DE9314CB7A2D",
-    "publishedAt":  "2026-12-04T15:45:03.1038858+08:00",
-    "notes":  "Use Label Tune-compatible Silkscreen outline centering for Auto Adjust Silkscreen, including RefDes and Value labels on top and bottom sides."
+    "sha256":  "DD4728CDA2D7FAD7EBACEB85B7F66D149CF2F2C300AA2D5B6CCCA35B0D699A85",
+    "publishedAt":  "2026-12-04T15:55:25.2605303+08:00",
+    "notes":  "Add Align Tool (zmalign) to the CL-Skill menu and include Align_Tool.zsking in the update package."
 }
