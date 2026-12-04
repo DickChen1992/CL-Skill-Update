@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.1",
-    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.1.exe",
+    "latestVersion":  "1.6.2",
+    "packageUrl":  "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.2.exe",
     "packageUrls":  [
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.1.exe",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.1/CL-Skill-Setup-1.6.1.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.1.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.1.exe"
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.2.exe",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.2/CL-Skill-Setup-1.6.2.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.2.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.2.exe"
                     ],
-    "sha256":  "0A82180DF6088F32D877AEEE0A5FE69FF286C85B0A8207BB1FFF5E0DBD5F96DB",
-    "publishedAt":  "2026-12-04T08:59:52.0764201+08:00",
-    "notes":  "Fix Auto Silk text block update and include component-attached labels."
+    "sha256":  "087A8977700376F8E4A786E67C635551EA602FB052BB2F01E30E3B192E2F8E6A",
+    "publishedAt":  "2026-12-04T09:27:07.5509713+08:00",
+    "notes":  "Package tested silk adjustment with 0402 font, unified rotation, and silk-frame centering."
 }
