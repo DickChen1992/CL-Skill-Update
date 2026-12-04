@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
     "latestVersion":  "1.6.11",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=6fd86154a05edb27347d5808360a2efb637fb00237cbab29e646eacf5c0de634",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=538a113976e61a6280a5ad042875a21a683ed4be89945d63c4befaabd604d1a0",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=6fd86154a05edb27347d5808360a2efb637fb00237cbab29e646eacf5c0de634",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.11/CL-Skill-Setup-1.6.11.exe?v=6fd86154a05edb27347d5808360a2efb637fb00237cbab29e646eacf5c0de634",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.11.exe?v=6fd86154a05edb27347d5808360a2efb637fb00237cbab29e646eacf5c0de634",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.11.exe?v=6fd86154a05edb27347d5808360a2efb637fb00237cbab29e646eacf5c0de634"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=538a113976e61a6280a5ad042875a21a683ed4be89945d63c4befaabd604d1a0",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.11/CL-Skill-Setup-1.6.11.exe?v=538a113976e61a6280a5ad042875a21a683ed4be89945d63c4befaabd604d1a0",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.11.exe?v=538a113976e61a6280a5ad042875a21a683ed4be89945d63c4befaabd604d1a0",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.11.exe?v=538a113976e61a6280a5ad042875a21a683ed4be89945d63c4befaabd604d1a0"
                     ],
-    "sha256":  "6FD86154A05EDB27347D5808360A2EFB637FB00237CBAB29E646EACF5C0DE634",
-    "publishedAt":  "2026-12-04T15:13:05.7286520+08:00",
-    "notes":  "Add Delete Xnet (dx): point-select components continuously, remove their signal-model Xnet links, and right-click Done to save/rebuild. Existing Creat Xnet (cx) workflow is also included."
+    "sha256":  "538A113976E61A6280A5AD042875A21A683ED4BE89945D63C4BEFAABD604D1A0",
+    "publishedAt":  "2026-12-04T15:26:53.8374652+08:00",
+    "notes":  "Improve Auto Adjust Silkscreen centering: use component body center instead of asymmetric full silk extents and converge placement within 0.01 database units."
 }
