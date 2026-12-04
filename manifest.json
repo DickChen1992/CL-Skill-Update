@@ -8,7 +8,7 @@
                         "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.11.exe",
                         "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe"
                     ],
-    "sha256":  "495A6A59D3E21A0C21873E0BD7AB710DEC3DA573485AD3E44919CB19CC6B7632",
-    "publishedAt":  "2026-12-04T10:23:30.8695949+08:00",
-    "notes":  "Show only rp in the CL-Skill menu inside the Package Symbol Editor"
+    "sha256":  "D6A885E8B138EC35790B0E5238A92A933AD1A6BE688C6B5674D7468918531AA6",
+    "publishedAt":  "2026-12-04T14:20:32.7011168+08:00",
+    "notes":  "Add XnetPro: run XnetPro, select two-pin series components, then right-click Done. Includes online updater and existing CL-Skill tools."
 }
