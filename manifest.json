@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.9",
-    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.9/CL-Skill-Setup-1.6.9.exe",
+    "latestVersion":  "1.6.10",
+    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.10/CL-Skill-Setup-1.6.10.exe",
     "packageUrls":  [
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.9/CL-Skill-Setup-1.6.9.exe",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.9.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.9.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.9.exe"
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.10/CL-Skill-Setup-1.6.10.exe",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.10.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.10.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.10.exe"
                     ],
-    "sha256":  "39DD372FE4DE244015F953885C3845CA6C36297D9933D6501B19C2F0ED735E87",
-    "publishedAt":  "2026-12-04T10:14:48.1967292+08:00",
-    "notes":  "Restrict Rename Pin Number to the Package Symbol Editor"
+    "sha256":  "C3E822034D05728F924621E22166ED870601015C0EF33C218D43617BEBDAE703",
+    "publishedAt":  "2026-12-04T10:17:28.4466131+08:00",
+    "notes":  "Hide Rename Pin Number outside the Package Symbol Editor"
 }
