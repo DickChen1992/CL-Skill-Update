@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
     "latestVersion":  "1.6.11",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=e2b661bf654ce10383b6f60926d41cee7fdeb32e80fa2414070c87adc6aff176",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=d79af8efafed2b60a840c70516d327ae9fcb50e48452d6ada7572a0a1d1e1c98",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=e2b661bf654ce10383b6f60926d41cee7fdeb32e80fa2414070c87adc6aff176",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.11/CL-Skill-Setup-1.6.11.exe?v=e2b661bf654ce10383b6f60926d41cee7fdeb32e80fa2414070c87adc6aff176",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.11.exe?v=e2b661bf654ce10383b6f60926d41cee7fdeb32e80fa2414070c87adc6aff176",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.11.exe?v=e2b661bf654ce10383b6f60926d41cee7fdeb32e80fa2414070c87adc6aff176"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=d79af8efafed2b60a840c70516d327ae9fcb50e48452d6ada7572a0a1d1e1c98",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.11/CL-Skill-Setup-1.6.11.exe?v=d79af8efafed2b60a840c70516d327ae9fcb50e48452d6ada7572a0a1d1e1c98",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.11.exe?v=d79af8efafed2b60a840c70516d327ae9fcb50e48452d6ada7572a0a1d1e1c98",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.11.exe?v=d79af8efafed2b60a840c70516d327ae9fcb50e48452d6ada7572a0a1d1e1c98"
                     ],
-    "sha256":  "E2B661BF654CE10383B6F60926D41CEE7FDEB32E80FA2414070C87ADC6AFF176",
-    "publishedAt":  "2026-12-04T15:00:26.7459468+08:00",
-    "notes":  "Creat Xnet: point-only continuous selection. Each component is processed immediately; blank picks are ignored; right-click Done ends the command. Commands: CreatXnet, Creat Xnet, cx."
+    "sha256":  "D79AF8EFAFED2B60A840C70516D327AE9FCB50E48452D6ADA7572A0A1D1E1C98",
+    "publishedAt":  "2026-12-04T15:03:53.9032771+08:00",
+    "notes":  "Creat Xnet: continuous point-only selection. Each pick is assigned immediately, blank picks are ignored, and right-click Done saves/rebuilds all Xnets and ends the command. Commands: CreatXnet, Creat Xnet, cx."
 }
