@@ -1,12 +1,12 @@
 {
     "product":  "CL-Skill",
     "latestVersion":  "1.6.11",
-    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.11/CL-Skill-Setup-1.6.11.exe",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=d6a885e8b138ec35790b0e5238a92a933ad1a6be688c6b5674d7468918531aa6",
     "packageUrls":  [
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.11/CL-Skill-Setup-1.6.11.exe",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.11.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.11.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.11.exe?v=d6a885e8b138ec35790b0e5238a92a933ad1a6be688c6b5674d7468918531aa6",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.11/CL-Skill-Setup-1.6.11.exe?v=d6a885e8b138ec35790b0e5238a92a933ad1a6be688c6b5674d7468918531aa6",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.11.exe?v=d6a885e8b138ec35790b0e5238a92a933ad1a6be688c6b5674d7468918531aa6",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.11.exe?v=d6a885e8b138ec35790b0e5238a92a933ad1a6be688c6b5674d7468918531aa6"
                     ],
     "sha256":  "D6A885E8B138EC35790B0E5238A92A933AD1A6BE688C6B5674D7468918531AA6",
     "publishedAt":  "2026-12-04T14:20:32.7011168+08:00",
