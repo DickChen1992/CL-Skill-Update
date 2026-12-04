@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "1.6.8",
-    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.8/CL-Skill-Setup-1.6.8.exe",
+    "latestVersion":  "1.6.9",
+    "packageUrl":  "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.9/CL-Skill-Setup-1.6.9.exe",
     "packageUrls":  [
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.8/CL-Skill-Setup-1.6.8.exe",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.8.exe",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.8.exe",
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.8.exe"
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v1.6.9/CL-Skill-Setup-1.6.9.exe",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-1.6.9.exe",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-1.6.9.exe",
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-1.6.9.exe"
                     ],
-    "sha256":  "8C9A4FB331E9BEAF2664055D3C72E8D092D1810301DC16D527D53EAC86E6FE01",
-    "publishedAt":  "2026-12-04T10:07:26.2955110+08:00",
-    "notes":  "Show shortcuts for every menu command and document them in Help"
+    "sha256":  "39DD372FE4DE244015F953885C3845CA6C36297D9933D6501B19C2F0ED735E87",
+    "publishedAt":  "2026-12-04T10:14:48.1967292+08:00",
+    "notes":  "Restrict Rename Pin Number to the Package Symbol Editor"
 }
