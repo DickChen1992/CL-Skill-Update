@@ -1,14 +1,13 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "2.0",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.exe?v=2AAA443792FAC4946086F20A1A205E11F10EEA79D5A9488885EFCB088A6DEE37",
+    "latestVersion":  "2.02",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.02.exe?v=E2C40269B7D5760145CBAC4D1F52267F54CC0031F34F2341076C18E5614521DD",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.exe?v=2AAA443792FAC4946086F20A1A205E11F10EEA79D5A9488885EFCB088A6DEE37",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v2.0/CL-Skill-Setup-V2.0.exe?v=2AAA443792FAC4946086F20A1A205E11F10EEA79D5A9488885EFCB088A6DEE37",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.0.exe?v=2AAA443792FAC4946086F20A1A205E11F10EEA79D5A9488885EFCB088A6DEE37",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.0.exe?v=2AAA443792FAC4946086F20A1A205E11F10EEA79D5A9488885EFCB088A6DEE37"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.02.exe?v=E2C40269B7D5760145CBAC4D1F52267F54CC0031F34F2341076C18E5614521DD",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.02.exe?v=E2C40269B7D5760145CBAC4D1F52267F54CC0031F34F2341076C18E5614521DD",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.02.exe?v=E2C40269B7D5760145CBAC4D1F52267F54CC0031F34F2341076C18E5614521DD"
                     ],
-    "sha256":  "2AAA443792FAC4946086F20A1A205E11F10EEA79D5A9488885EFCB088A6DEE37",
-    "publishedAt":  "2026-12-07T23:37:16.8679647+08:00",
-    "notes":  "CL-Skill V2.0 正式版：安装时授权、独立产品密钥、标准帮助窗口、加密 SKILL 文件完整性、EDA365 启动项保留和单菜单保护。"
+    "sha256":  "E2C40269B7D5760145CBAC4D1F52267F54CC0031F34F2341076C18E5614521DD",
+    "publishedAt":  "2026-12-08T22:25:19+08:00",
+    "notes":  "CL-Skill V2.02: reorganized CL-Skill menu, added Output Tools, filename-prefixed deliverables, removed Drill Output and Baidu Pan Download, and fixed relative Xnet startup paths."
 }
