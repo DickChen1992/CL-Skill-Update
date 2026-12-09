@@ -3,7 +3,7 @@ CL-Skill 用户手册
 
 适用范围
 --------
-本手册适用于 Allegro PCB Editor 16.6 中的 CL-Skill V2.0.4。
+本手册适用于 Allegro PCB Editor 16.6 中的 CL-Skill V2.0.5。
 安装或升级后请完全退出 Allegro，再重新启动，使菜单和快捷键重新加载。
 
 
@@ -103,7 +103,12 @@ un       Uninstall CL-Skill          CLS_Uninstall
     按 RefDes 前缀快速排列元件。先按工具提示选择需要处理的元件。
 
 15. Quick Create Dpair（qd）
-    快速创建一组差分对。按界面提示选择两条网络并输入差分对名称。
+    创建、自动批量创建、删除和通配符批量删除差分对。
+    - 选择两根网络：保持手动创建或删除方式。
+    - 选择三根及以上网络：按 P/N 或 +/- 自动识别多组，无法匹配的网络自动忽略。
+    - Batch Create / Batch Delete：输入正负网络通配符，只处理匹配的差分对。
+    - 默认名称会去掉 P/N 或 +/-，例如 DDR3_DQS0_N + DDR3_DQS0_P
+      生成 DP_DDR3_DQS0。
 
 16. Auto Adjust Silkscreen（sk）
     一键调整全部 RefDes 和 Value 的丝印字符。
