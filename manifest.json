@@ -1,13 +1,13 @@
 {
     "product":  "CL-Skill",
     "latestVersion":  "2.04",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=bd3ba3b741d79773a80d7737f4ba6b5344d0bcaf7b1cb8420f88f3d3784a9cda",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=181e2e3ba92c555585cfc7adfdd08f59e510e9f9442385436e82e56abc5ff50a",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=bd3ba3b741d79773a80d7737f4ba6b5344d0bcaf7b1cb8420f88f3d3784a9cda",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.0.4.exe?v=bd3ba3b741d79773a80d7737f4ba6b5344d0bcaf7b1cb8420f88f3d3784a9cda",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.0.4.exe?v=bd3ba3b741d79773a80d7737f4ba6b5344d0bcaf7b1cb8420f88f3d3784a9cda"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=181e2e3ba92c555585cfc7adfdd08f59e510e9f9442385436e82e56abc5ff50a",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.0.4.exe?v=181e2e3ba92c555585cfc7adfdd08f59e510e9f9442385436e82e56abc5ff50a",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.0.4.exe?v=181e2e3ba92c555585cfc7adfdd08f59e510e9f9442385436e82e56abc5ff50a"
                     ],
-    "sha256":  "BD3BA3B741D79773A80D7737F4BA6B5344D0BCAF7B1CB8420F88F3D3784A9CDA",
-    "publishedAt":  "2026-12-09T11:44:18+08:00",
-    "notes":  "CL-Skill V2.0.4: fixes ProductionData helper path detection and packages help content as plaintext instead of TSD-wrapped Markdown."
+    "sha256":  "181E2E3BA92C555585CFC7ADFDD08F59E510E9F9442385436E82E56ABC5FF50A",
+    "publishedAt":  "2026-12-09T11:53:43+08:00",
+    "notes":  "CL-Skill V2.0.4: fixes ProductionData helper path detection and opens help in a native Allegro text window."
 }
