@@ -1,13 +1,13 @@
 {
     "product":  "CL-Skill",
     "latestVersion":  "2.04",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=0c37b54c4874c01570ec06a68a9fc77e605d57bb945b54b956d08e441f9e75b5",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=e03b47f581b9d3c8290d7d7fc0d2d1ef01148d98d385fbce0fe5aadc0b413c61",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=0c37b54c4874c01570ec06a68a9fc77e605d57bb945b54b956d08e441f9e75b5",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.0.4.exe?v=0c37b54c4874c01570ec06a68a9fc77e605d57bb945b54b956d08e441f9e75b5",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.0.4.exe?v=0c37b54c4874c01570ec06a68a9fc77e605d57bb945b54b956d08e441f9e75b5"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=e03b47f581b9d3c8290d7d7fc0d2d1ef01148d98d385fbce0fe5aadc0b413c61",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.0.4.exe?v=e03b47f581b9d3c8290d7d7fc0d2d1ef01148d98d385fbce0fe5aadc0b413c61",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.0.4.exe?v=e03b47f581b9d3c8290d7d7fc0d2d1ef01148d98d385fbce0fe5aadc0b413c61"
                     ],
-    "sha256":  "0C37B54C4874C01570EC06A68A9FC77E605D57BB945B54B956D08E441F9E75B5",
-    "publishedAt":  "2026-12-09T13:37:58+08:00",
-    "notes":  "CL-Skill V2.0.4: fixes ProductionData paths and adds a scrollable Chinese native Allegro help form."
+    "sha256":  "E03B47F581B9D3C8290D7D7FC0D2D1EF01148D98D385FBCE0FE5AADC0B413C61",
+    "publishedAt":  "2026-12-09T13:41:27+08:00",
+    "notes":  "CL-Skill V2.0.4: fixes ProductionData paths and provides a compact native Allegro Chinese help form."
 }
