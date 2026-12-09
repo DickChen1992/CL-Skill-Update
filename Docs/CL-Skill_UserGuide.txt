@@ -3,7 +3,7 @@ CL-Skill 用户手册
 
 适用范围
 --------
-本手册适用于 Allegro PCB Editor 16.6 中的 CL-Skill V2.0。
+本手册适用于 Allegro PCB Editor 16.6 中的 CL-Skill V2.0.3。
 安装或升级后请完全退出 Allegro，再重新启动，使菜单和快捷键重新加载。
 
 
@@ -12,36 +12,36 @@ CL-Skill 用户手册
 在 Allegro 画布中直接输入以下按键，不需要按回车。
 
 快捷键   菜单名称                    底层命令
-aw       Auto Artwork                CLS_AutoArtwork
-pc       Paste Color                 CLS_PasteColor
-al       Align Tool                  CLS_AlignTool / zmalign
-cy       Copy Color                  colorcopy
-ct       Place Chinese Text          acn
-pp       Cline to Shape              c2s
-av       Auto Place Via              zadv
-xc       Cline Cut                   cline_segs_cut
-os       Create Outline Shape        outline_shape_create
-pa       Create Panel Artwork        CLS_CreatePanelArtwork
-qw       Quick Cline Window          qcw
-cx       Creat Xnet                  CLS_OpenCreatXnet
-dx       Delete Xnet                 CLS_OpenDeleteXnet
-qr       Quick Arrange Comp          CLS_OpenQuickArrange
-qd       Quick Create Dpair          CLS_OpenQuickDpair
-sk       Auto Adjust Silkscreen      CLS_OpenAutoSilk
+aw       Board Initial Tools/Auto Artwork  CLS_AutoArtwork
+pd       CL-Skill > Output Tools > Assembly_Outline Data  CLS_ProductionData
+pc       Board Initial Tools/Paste Color  CLS_PasteColor
+al       Other/Align Tool            CLS_AlignTool / zmalign
+cy       Other/Copy Color            colorcopy
+ct       Layout Tools/Place Chinese Text  acn
+pp       Layout Tools/Cline to Shape  c2s
+av       Layout Tools/Auto Place Via  zadv
+xc       Layout Tools/Cline Cut  cline_segs_cut
+os       Layout Tools/Create Outline Shape  outline_shape_create
+pa       Output Tools/Create Panel Artwork  CLS_CreatePanelArtwork
+qw       Layout Tools/Quick Cline Window  qcw
+cx       Layout Tools/Creat Xnet  CLS_OpenCreatXnet
+dx       Layout Tools/Delete Xnet  CLS_OpenDeleteXnet
+qr       Layout Tools/Quick Arrange Comp  CLS_OpenQuickArrange
+qd       Layout Tools/Quick Create Dpair  CLS_OpenQuickDpair
+sk       Board Initial Tools/Auto Adjust Silkscreen  CLS_OpenAutoSilk
 rp       Rename Pin Number           CLS_RenamePinNumber
 ud       Update                      CLS_OpenUpdate
-bd       Baidu Pan Download          CLS_OpenBaiduDownload
 la       Get License / Activation  CLS_OpenActivation
 hp       Help                        CLS_Help
 un       Uninstall CL-Skill          CLS_Uninstall
 
 快捷键说明：
 1. 快捷键统一为小写字母，在 PCB 画布中直接输入。
-2. 原有快捷键保持不变；新增 Align Tool 的 al 和百度网盘下载的 bd。
+2. 原有快捷键保持不变；新增 Align Tool 的 al。
 3. rp 只在封装/符号编辑器中执行；在 PCB Editor 中运行会给出提示。
 4. 如果快捷键与个人环境中的其他 Skill 冲突，可在以下文件中修改：
    CL-Skill\Shortcuts\CL-Skill_Shortcuts.il
-5. 菜单会自动检查并补加载 Xnet、快速排列、差分对和丝印模块，
+5. 菜单会自动检查并补加载快速排列、差分对和丝印模块，
    即使其他电脑的 allegro.ilinit 不完整，也不会直接出现 Command not found。
    自 1.6.19 起，菜单直接调用工具函数，不再通过 axlShell 二次转发。
    自 1.6.20 起，Done、取消和空选择都会清理选择状态并结束命令。
@@ -118,28 +118,26 @@ un       Uninstall CL-Skill          CLS_Uninstall
     Package Symbol Editor。
 
 
+CL-Skill > Output Tools > Assembly_Outline Data（pd）
+    集成版仅输出 02_贴片文件 和 03_板框文件，不执行 Auto Artwork 或 Auto Adjust Silkscreen。位号图、坐标文件、ADT/ADB DXF 均以 PCB 文件名开头。
+    不再创建 01_制版文件，不生成制版 Gerber 或钻孔资料。
+
 维护功能
 --------
 
 1. Update（ud）
    菜单路径：CL-Skill > Other > Update
    稳定入口为 CLS_OpenUpdate；会自动搜索常见安装目录并启动更新界面。
-   如果更新脚本缺失或 GitHub 检查失败，会改用百度网盘下载。
+   如果更新脚本缺失，会提示重新安装；网络检查失败会显示错误信息。
    检查 GitHub 在线清单并下载最新安装程序。
    下载完成后先校验 SHA256，再保存到 CL-Skill\Downloads。
    请关闭 Allegro 后运行下载的安装程序，安装完成再重新启动 Allegro。
 
-2. Baidu Pan Download（bd）
-   菜单路径：CL-Skill > Other > Baidu Pan Download
-   链接：https://pan.baidu.com/s/11xOhHlKgbLJ01B9xi23ejQ
-   提取码：yarx
-   工具会自动复制提取码并打开百度网盘共享页面。
-
-3. Help（hp）
+2. Help（hp）
    菜单路径：CL-Skill > Other > Help
    打开本用户手册。
 
-4. Uninstall CL-Skill（un）
+3. Uninstall CL-Skill（un）
    菜单路径：CL-Skill > Other > Uninstall CL-Skill
    删除 CL-Skill 文件及 Allegro 启动加载配置。执行后重新启动 Allegro。
 

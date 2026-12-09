@@ -1,7 +1,7 @@
 # CL-Skill 详细使用手册
 
 适用环境：Allegro PCB Editor 16.6  
-适用版本：CL-Skill V2.0 及以上  
+适用版本：CL-Skill V2.0.3 及以上  
 菜单位置：`CL-Skill`
 
 > 安装、升级或新增 Skill 后，请完全退出 Allegro 再重新启动，使菜单、快捷键和命令重新加载。
@@ -30,7 +30,7 @@
 20. [Update](#18-update)
 21. [Help](#19-help)
 22. [Uninstall CL-Skill](#20-uninstall-cl-skill)
-23. [Baidu Pan Download](#21-baidu-pan-download)
+23. [Output Tools](#output-tools)
 24. [高级命令与故障排查](#高级命令与故障排查)
 
 ---
@@ -74,25 +74,25 @@ Auto Adjust Silkscreen 的底层函数。发现缺失时会自动补加载对应
 
 | 快捷键 | 菜单名称 | 主要命令 | 作用 |
 | --- | --- | --- | --- |
-| `aw` | Auto Artwork | `CLS_AutoArtwork` / `Autoart` | 重建 PCB 光绘 Film |
-| `pc` | Paste Color | `CLS_PasteColor` / `colorpaste` | 应用当前加载的颜色方案 |
-| `al` | Align Tool | `CLS_AlignTool` / `zmalign` | 启动对象对齐工具 |
-| `cy` | Copy Color | `colorcopy` | 导出当前设计的颜色配置 |
-| `ct` | Place Chinese Text | `acn` | 放置中文文字 |
-| `pp` | Cline to Shape | `c2s` | 将 Cline 转换为 Shape |
-| `av` | Auto Place Via | `zadv` | 自动放置过孔 |
-| `xc` | Cline Cut | `cline_segs_cut` | 切割 Cline |
-| `os` | Create Outline Shape | `outline_shape_create` | 创建板框 Shape |
-| `pa` | Create Panel Artwork | `CLS_CreatePanelArtwork` | 创建拼板 Artwork |
-| `qw` | Quick Cline Window | `qcw` | 根据 Cline 创建阻焊开窗 |
-| `cx` | Creat Xnet | `CLS_OpenCreatXnet` | 连续创建 Xnet |
-| `dx` | Delete Xnet | `CLS_OpenDeleteXnet` | 连续删除 Xnet |
-| `qr` | Quick Arrange Comp | `CLS_OpenQuickArrange` | 快速分组排列元件 |
-| `qd` | Quick Create Dpair | `CLS_OpenQuickDpair` | 快速创建差分对 |
-| `sk` | Auto Adjust Silkscreen | `CLS_OpenAutoSilk` | 统一并居中丝印字符 |
+| `aw` | Board Initial Tools > Auto Artwork | `CLS_AutoArtwork` / `Autoart` | 重建 PCB 光绘 Film |
+| `pd` | CL-Skill > Output Tools > Assembly_Outline Data | `CLS_ProductionData` | 输出贴片资料和板框资料 |
+| `pc` | Board Initial Tools > Paste Color | `CLS_PasteColor` / `colorpaste` | 应用当前加载的颜色方案 |
+| `al` | Other > Align Tool | `CLS_AlignTool` / `zmalign` | 启动对象对齐工具 |
+| `cy` | Other > Copy Color | `colorcopy` | 导出当前设计的颜色配置 |
+| `ct` | Layout Tools > Place Chinese Text | `acn` | 放置中文文字 |
+| `pp` | Layout Tools > Cline to Shape | `c2s` | 将 Cline 转换为 Shape |
+| `av` | Layout Tools > Auto Place Via | `zadv` | 自动放置过孔 |
+| `xc` | Layout Tools > Cline Cut | `cline_segs_cut` | 切割 Cline |
+| `os` | Layout Tools > Create Outline Shape | `outline_shape_create` | 创建板框 Shape |
+| `pa` | Output Tools > Create Panel Artwork | `CLS_CreatePanelArtwork` | 创建拼板 Artwork |
+| `qw` | Layout Tools > Quick Cline Window | `qcw` | 根据 Cline 创建阻焊开窗 |
+| `cx` | Layout Tools > Creat Xnet | `CLS_OpenCreatXnet` | 连续创建 Xnet |
+| `dx` | Layout Tools > Delete Xnet | `CLS_OpenDeleteXnet` | 连续删除 Xnet |
+| `qr` | Layout Tools > Quick Arrange Comp | `CLS_OpenQuickArrange` | 快速分组排列元件 |
+| `qd` | Layout Tools > Quick Create Dpair | `CLS_OpenQuickDpair` | 快速创建差分对 |
+| `sk` | Board Initial Tools > Auto Adjust Silkscreen | `CLS_OpenAutoSilk` | 统一并居中丝印字符 |
 | `rp` | Rename Pin Number | `CLS_RenamePinNumber` / `rpn` | 重命名封装引脚号 |
 | `ud` | Update | `CLS_OpenUpdate` | 检查并下载在线升级包 |
-| `bd` | Baidu Pan Download | `CLS_OpenBaiduDownload` | 打开百度网盘备用下载 |
 | `la` | Get License / Activation | `CLS_OpenActivation` | 查看机器码并激活软件 |
 | `hp` | Help | `CLS_Help` | 打开用户手册 |
 | `un` | Uninstall CL-Skill | `CLS_Uninstall` | 卸载 CL-Skill |
@@ -138,7 +138,7 @@ CL-Skill 在安装阶段完成授权。未激活时，安装器不会部署 CL-S
 ---
 ## 1. Auto Artwork
 
-**菜单：** `CL-Skill > Auto Artwork`  
+**菜单：** `CL-Skill > Board Initial Tools > Auto Artwork`  
 **快捷键：** `aw`  
 **命令：** `CLS_AutoArtwork` 或 `Autoart`
 
@@ -191,7 +191,7 @@ CL-Skill 在安装阶段完成授权。未激活时，安装器不会部署 CL-S
 
 ## 2. Paste Color
 
-**菜单：** `CL-Skill > Paste Color`  
+**菜单：** `CL-Skill > Board Initial Tools > Paste Color`  
 **快捷键：** `pc`  
 **命令：** `CLS_PasteColor` 或 `colorpaste`
 
@@ -218,7 +218,7 @@ CL-Skill 在安装阶段完成授权。未激活时，安装器不会部署 CL-S
 
 ## 3. Align Tool
 
-**菜单：** `CL-Skill > Align Tool`  
+**菜单：** `CL-Skill > Other > Align Tool`  
 **快捷键：** `al`  
 **命令：** `CLS_AlignTool`；底层命令 `zmalign`
 
@@ -254,7 +254,7 @@ CL-Skill 在安装阶段完成授权。未激活时，安装器不会部署 CL-S
 
 ## 4. Copy Color
 
-**菜单：** `CL-Skill > Copy Color`  
+**菜单：** `CL-Skill > Other > Copy Color`  
 **快捷键：** `cy`  
 **命令：** `colorcopy`
 
@@ -297,7 +297,7 @@ colorpaste
 
 ## 5. Place Chinese Text
 
-**菜单：** `CL-Skill > Place Chinese Text`  
+**菜单：** `CL-Skill > Layout Tools > Place Chinese Text`  
 **快捷键：** `ct`  
 **命令：** `acn`
 
@@ -326,7 +326,7 @@ colorpaste
 
 ## 6. Cline to Shape
 
-**菜单：** `CL-Skill > Cline to Shape`  
+**菜单：** `CL-Skill > Layout Tools > Cline to Shape`  
 **快捷键：** `pp`  
 **命令：** `c2s`
 
@@ -354,7 +354,7 @@ colorpaste
 
 ## 7. Auto Place Via
 
-**菜单：** `CL-Skill > Auto Place Via`  
+**菜单：** `CL-Skill > Layout Tools > Auto Place Via`  
 **快捷键：** `av`  
 **命令：** `zadv`
 
@@ -388,7 +388,7 @@ colorpaste
 
 ## 8. Cline Cut
 
-**菜单：** `CL-Skill > Cline Cut`  
+**菜单：** `CL-Skill > Layout Tools > Cline Cut`  
 **快捷键：** `xc`  
 **命令：** `cline_segs_cut`
 
@@ -417,7 +417,7 @@ colorpaste
 
 ## 9. Create Outline Shape
 
-**菜单：** `CL-Skill > Create Outline Shape`  
+**菜单：** `CL-Skill > Layout Tools > Create Outline Shape`  
 **快捷键：** `os`  
 **命令：** `outline_shape_create`
 
@@ -451,7 +451,7 @@ colorpaste
 
 ## 10. Create Panel Artwork
 
-**菜单：** `CL-Skill > Create Panel Artwork`  
+**菜单：** `CL-Skill > Output Tools > Create Panel Artwork`  
 **快捷键：** `pa`  
 **命令：** `CLS_CreatePanelArtwork`；底层命令 `maedge`
 
@@ -507,7 +507,7 @@ C:\Cadence\SPB_Data\pcbenv\PanelLib
 
 ## 11. Quick Cline Window
 
-**菜单：** `CL-Skill > Quick Cline Window`  
+**菜单：** `CL-Skill > Layout Tools > Quick Cline Window`  
 **快捷键：** `qw`  
 **命令：** `qcw`
 
@@ -562,7 +562,7 @@ expansion
 
 ## 12. Creat Xnet
 
-**菜单：** `CL-Skill > Creat Xnet`  
+**菜单：** `CL-Skill > Layout Tools > Creat Xnet`  
 **快捷键：** `cx`  
 **命令：** `CLS_OpenCreatXnet`；底层命令 `CreatXnet`、`Creat Xnet` 或 `XnetPro`
 
@@ -605,7 +605,7 @@ expansion
 
 ## 13. Delete Xnet
 
-**菜单：** `CL-Skill > Delete Xnet`  
+**菜单：** `CL-Skill > Layout Tools > Delete Xnet`  
 **快捷键：** `dx`  
 **命令：** `CLS_OpenDeleteXnet`；底层命令 `DeleteXnet` 或 `Delete Xnet`
 
@@ -641,7 +641,7 @@ DEFAULT_SIGNAL_MODEL
 
 ## 14. Quick Arrange Comp
 
-**菜单：** `CL-Skill > Quick Arrange Comp`  
+**菜单：** `CL-Skill > Layout Tools > Quick Arrange Comp`  
 **快捷键：** `qr`  
 **命令：** `CLS_OpenQuickArrange`；底层命令 `qac`
 
@@ -690,7 +690,7 @@ DEFAULT_SIGNAL_MODEL
 
 ## 15. Quick Create Dpair
 
-**菜单：** `CL-Skill > Quick Create Dpair`  
+**菜单：** `CL-Skill > Layout Tools > Quick Create Dpair`  
 **快捷键：** `qd`  
 **命令：** `CLS_OpenQuickDpair`；底层命令 `qdp`
 
@@ -734,7 +734,7 @@ DP_<第一条网络名>
 
 ## 16. Auto Adjust Silkscreen
 
-**菜单：** `CL-Skill > Auto Adjust Silkscreen`  
+**菜单：** `CL-Skill > Board Initial Tools > Auto Adjust Silkscreen`  
 **快捷键：** `sk`  
 **命令：** `CLS_OpenAutoSilk`；底层命令 `CLS_AutoSilk`
 
@@ -871,8 +871,8 @@ DP_<第一条网络名>
 - 下载的安装包必须先关闭 Allegro 再运行。
 - GitHub 网络不稳定时，工具会尝试清单中的备用地址。
 - `CLS_OpenUpdate` 是稳定入口；会自动搜索常见安装目录并直接启动更新界面。
-- 如果更新脚本确实缺失，工具会打开最新版下载页，避免更新入口完全不可用。
-- GitHub 检查失败时，更新窗口会提示改用百度网盘下载。
+- 如果更新脚本确实缺失，工具会提示重新安装。
+- 网络检查失败时，更新窗口会显示错误信息。
 
 ---
 
@@ -935,47 +935,27 @@ C:\Cadence\SPB_Data\CL-Skill\Docs\CL-Skill_UserGuide.md
 
 ---
 
-## 21. Baidu Pan Download
+## Output Tools
 
-**菜单：** `CL-Skill > Other > Baidu Pan Download`  
-**快捷键：** `bd`  
-**命令：** `CLS_OpenBaiduDownload`
+**菜单：** `CL-Skill > Output Tools > Assembly_Outline Data`  
+**快捷键：** `pd`  
+**命令：** `CLS_ProdAll`
 
-### 用途
-
-当 GitHub、Pages、jsDelivr 或 raw 地址访问不稳定时，使用百度网盘作为备用下载渠道。
-
-### 分享信息
+集成版仅输出贴片资料和板框资料：
 
 ```text
-链接：https://pan.baidu.com/s/11xOhHlKgbLJ01B9xi23ejQ
-提取码：yarx
+02_贴片文件/
+  钢网文件/
+  <board>_坐标文件.xlsx
+  <board>_位号图.pdf
+03_板框文件/
+  <board>_ADT.dxf
+  <board>_ADB.dxf
 ```
 
-### 操作步骤
+集成版不会执行 Auto Artwork 或 Auto Adjust Silkscreen，只创建本次贴片输出所需的 Film。
 
-1. 输入 `bd`，或点击 `CL-Skill > Other > Baidu Pan Download`。
-2. 工具会把提取码 `yarx` 自动写入剪贴板，并打开百度网盘共享页面。
-3. 登录百度网盘。
-4. 输入或粘贴提取码 `yarx`。
-5. 进入 `CL Skill` 文件夹。
-6. 下载版本号最新的 `CL-Skill-Setup-x.y.z.exe`。
-7. 关闭 Allegro。
-8. 运行安装程序，完成后重新启动 Allegro。
-
-### 使用场景
-
-- GitHub Release 下载失败。
-- GitHub Raw、Pages 或 jsDelivr 无法访问。
-- 自动更新脚本缺失，但网盘仍可正常访问。
-- 需要把离线安装包转给其他电脑。
-
-### 注意
-
-- 网盘中的版本可能与在线清单发布时间略有延迟，以文件名中的版本号为准。
-- 安装前建议核对分享文件夹中的版本和 SHA256。
-- 百度网盘链接或提取码失效时，需要重新生成分享链接并更新
-  `Shortcuts\CL-Skill_Shortcuts.il` 和本手册。
+集成版不再创建 `01_制版文件`，不生成制版 Gerber、钻孔文件或钻孔表。
 
 ---
 
@@ -1064,7 +1044,6 @@ C:\Cadence\SPB_Data\pcbenv\allegro.ilinit
 | 1.6.20 | 修复 Done、取消或空选择后命令无法退出的问题，统一恢复右键菜单并结束命令 |
 | 1.6.19 | 改为直接调用工具函数并增加多安装目录查找，修复 1.6.18 菜单包装执行失败 |
 | 1.6.18 | 菜单自动补加载 Xnet、快速排列、差分对和丝印模块，修复其他电脑 `Command not found` |
-| 1.6.17 | 修复 Update 提示参数错误，新增百度网盘备用下载和快捷键 `bd` |
 | 1.6.16 | 修复 Update 脚本路径定位失败，并增加最新版下载页兜底 |
 | 1.6.15 | 修复其他电脑点击 Update 时提示 `Command not found: CLS_UpdateInstall` |
 | 1.6.14 | 增加覆盖全部菜单工具的详细 Markdown 使用手册 |

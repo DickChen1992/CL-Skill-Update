@@ -1,10 +1,10 @@
 # CL-Skill Update
 
-正式版本：V2.0
+正式版本：V2.0.3
 
 安装包：
 
-- `packages/CL-Skill-Setup-V2.0.exe`
+- `packages/CL-Skill-Setup-V2.0.3.exe`
 
 更新清单：
 
@@ -15,4 +15,6 @@
 - `Docs/CL-Skill_UserGuide.md`
 - `Docs/CL-Skill_UserGuide.txt`
 
-历史安装包、历史 Release 和历史标签不再保留。
+发布说明：
+
+- `CL-Skill-V2.0.3-ReleaseNotes.md`
