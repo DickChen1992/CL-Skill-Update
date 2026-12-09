@@ -1,13 +1,13 @@
 {
     "product":  "CL-Skill",
     "latestVersion":  "2.04",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=7437cdf109ec56aae0cb5d80f0f12e676f0948e2784871013ae0b3aa9a9a97e5",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=d9a2f9c5b1e6de8d71656df5db9b97932498dffcefd33dc1d850188d4e1e53e5",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=7437cdf109ec56aae0cb5d80f0f12e676f0948e2784871013ae0b3aa9a9a97e5",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.0.4.exe?v=7437cdf109ec56aae0cb5d80f0f12e676f0948e2784871013ae0b3aa9a9a97e5",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.0.4.exe?v=7437cdf109ec56aae0cb5d80f0f12e676f0948e2784871013ae0b3aa9a9a97e5"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=d9a2f9c5b1e6de8d71656df5db9b97932498dffcefd33dc1d850188d4e1e53e5",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.0.4.exe?v=d9a2f9c5b1e6de8d71656df5db9b97932498dffcefd33dc1d850188d4e1e53e5",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.0.4.exe?v=d9a2f9c5b1e6de8d71656df5db9b97932498dffcefd33dc1d850188d4e1e53e5"
                     ],
-    "sha256":  "7437CDF109EC56AAE0CB5D80F0F12E676F0948E2784871013AE0B3AA9A9A97E5",
-    "publishedAt":  "2026-12-09T11:55:07+08:00",
-    "notes":  "CL-Skill V2.0.4: fixes ProductionData helper path detection and opens help in a native Allegro text window."
+    "sha256":  "D9A2F9C5B1E6DE8D71656DF5DB9B97932498DFFCEFD33DC1D850188D4E1E53E5",
+    "publishedAt":  "2026-12-09T12:02:49+08:00",
+    "notes":  "CL-Skill V2.0.4: fixes ProductionData path detection and adds a detailed Chinese help form with bold shortcuts."
 }
