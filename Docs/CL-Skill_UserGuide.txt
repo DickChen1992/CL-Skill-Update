@@ -3,7 +3,7 @@ CL-Skill 用户手册
 
 适用范围
 --------
-本手册适用于 Allegro PCB Editor 16.6 中的 CL-Skill V2.0.3。
+本手册适用于 Allegro PCB Editor 16.6 中的 CL-Skill V2.0.4。
 安装或升级后请完全退出 Allegro，再重新启动，使菜单和快捷键重新加载。
 
 

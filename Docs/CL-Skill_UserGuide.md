@@ -1,7 +1,7 @@
 # CL-Skill 详细使用手册
 
 适用环境：Allegro PCB Editor 16.6  
-适用版本：CL-Skill V2.0.3 及以上  
+适用版本：CL-Skill V2.0.4 及以上  
 菜单位置：`CL-Skill`
 
 > 安装、升级或新增 Skill 后，请完全退出 Allegro 再重新启动，使菜单、快捷键和命令重新加载。

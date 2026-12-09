@@ -1,13 +1,13 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "2.03",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.3.exe?v=9a8816ff43a27eabcf102a5be6e37a8e13822e22206613e04b5e91b038f75647",
+    "latestVersion":  "2.04",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=bd3ba3b741d79773a80d7737f4ba6b5344d0bcaf7b1cb8420f88f3d3784a9cda",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.3.exe?v=9a8816ff43a27eabcf102a5be6e37a8e13822e22206613e04b5e91b038f75647",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.0.3.exe?v=9a8816ff43a27eabcf102a5be6e37a8e13822e22206613e04b5e91b038f75647",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.0.3.exe?v=9a8816ff43a27eabcf102a5be6e37a8e13822e22206613e04b5e91b038f75647"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=bd3ba3b741d79773a80d7737f4ba6b5344d0bcaf7b1cb8420f88f3d3784a9cda",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.0.4.exe?v=bd3ba3b741d79773a80d7737f4ba6b5344d0bcaf7b1cb8420f88f3d3784a9cda",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.0.4.exe?v=bd3ba3b741d79773a80d7737f4ba6b5344d0bcaf7b1cb8420f88f3d3784a9cda"
                     ],
-    "sha256":  "9A8816FF43A27EABCF102A5BE6E37A8E13822E22206613E04B5E91B038F75647",
-    "publishedAt":  "2026-12-09T09:30:41+08:00",
-    "notes":  "CL-Skill V2.0.3: all installed SKILL sources are encrypted, loaded through protected runtime passwords, and legacy plaintext sources are removed during upgrades."
+    "sha256":  "BD3BA3B741D79773A80D7737F4BA6B5344D0BCAF7B1CB8420F88F3D3784A9CDA",
+    "publishedAt":  "2026-12-09T11:44:18+08:00",
+    "notes":  "CL-Skill V2.0.4: fixes ProductionData helper path detection and packages help content as plaintext instead of TSD-wrapped Markdown."
 }
