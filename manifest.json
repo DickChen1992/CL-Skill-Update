@@ -1,13 +1,13 @@
 {
     "product":  "CL-Skill",
     "latestVersion":  "2.04",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=e03b47f581b9d3c8290d7d7fc0d2d1ef01148d98d385fbce0fe5aadc0b413c61",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=3813f069ee2a8c905d5f62c929592059fad21b43f00ebc07399dff8f8638c4c5",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=e03b47f581b9d3c8290d7d7fc0d2d1ef01148d98d385fbce0fe5aadc0b413c61",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.0.4.exe?v=e03b47f581b9d3c8290d7d7fc0d2d1ef01148d98d385fbce0fe5aadc0b413c61",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.0.4.exe?v=e03b47f581b9d3c8290d7d7fc0d2d1ef01148d98d385fbce0fe5aadc0b413c61"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.4.exe?v=3813f069ee2a8c905d5f62c929592059fad21b43f00ebc07399dff8f8638c4c5",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.0.4.exe?v=3813f069ee2a8c905d5f62c929592059fad21b43f00ebc07399dff8f8638c4c5",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.0.4.exe?v=3813f069ee2a8c905d5f62c929592059fad21b43f00ebc07399dff8f8638c4c5"
                     ],
-    "sha256":  "E03B47F581B9D3C8290D7D7FC0D2D1EF01148D98D385FBCE0FE5AADC0B413C61",
-    "publishedAt":  "2026-12-09T13:41:27+08:00",
-    "notes":  "CL-Skill V2.0.4: fixes ProductionData paths and provides a compact native Allegro Chinese help form."
+    "sha256":  "3813F069EE2A8C905D5F62C929592059FAD21B43F00EBC07399DFF8F8638C4C5",
+    "publishedAt":  "2026-12-09T13:55:08+08:00",
+    "notes":  "CL-Skill V2.0.4: fixes ProductionData paths and restores a standalone Chinese HelpUI backed by plaintext GBK resources."
 }
