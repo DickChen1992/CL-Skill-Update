@@ -3,7 +3,7 @@ CL-Skill 用户手册
 
 适用范围
 --------
-本手册适用于 Allegro PCB Editor 16.6 中的 CL-Skill V2.0.5。
+本手册适用于 Allegro PCB Editor 16.6 中的 CL-Skill V2.1.0。
 安装或升级后请完全退出 Allegro，再重新启动，使菜单和快捷键重新加载。
 
 
@@ -24,10 +24,8 @@ xc       Layout Tools/Cline Cut  cline_segs_cut
 os       Layout Tools/Create Outline Shape  outline_shape_create
 pa       Output Tools/Create Panel Artwork  CLS_CreatePanelArtwork
 qw       Layout Tools/Quick Cline Window  qcw
-cx       Layout Tools/Creat Xnet  CLS_OpenCreatXnet
-dx       Layout Tools/Delete Xnet  CLS_OpenDeleteXnet
 qr       Layout Tools/Quick Arrange Comp  CLS_OpenQuickArrange
-qd       Layout Tools/Quick Create Dpair  CLS_OpenQuickDpair
+qd       Layout Tools/CM Setup  CLS_OpenQuickDpair
 sk       Board Initial Tools/Auto Adjust Silkscreen  CLS_OpenAutoSilk
 rp       Rename Pin Number           CLS_RenamePinNumber
 ud       Update                      CLS_OpenUpdate
@@ -86,31 +84,20 @@ un       Uninstall CL-Skill          CLS_Uninstall
 11. Quick Cline Window（qw）
     根据选中的 Cline 或 Cline 线段创建阻焊开窗 Shape。
 
-12. Creat Xnet（cx）
-    为两脚串联器件创建 Xnet。
-    - 命令启动后逐个点选器件，每次点选都会立即处理当前器件。
-    - 有效器件必须正好有两个引脚，且引脚编号为 1 和 2。
-    - 工具会设置信号模型，并在右键 Done 后保存设计、重建 Xnet。
-    - 右键 Done 只用于结束命令，不需要每选一个器件就执行 Done。
-
-13. Delete Xnet（dx）
-    删除器件上的 Xnet 信号模型。
-    - 逐个点选需要删除 Xnet 的器件，每次点选都会立即移除模型。
-    - 右键 Done 后保存设计并重建 Xnet。
-    - 没有 SIGNAL_MODEL 的器件会被跳过。
-
-14. Quick Arrange Comp（qr）
+12. Quick Arrange Comp（qr）
     按 RefDes 前缀快速排列元件。先按工具提示选择需要处理的元件。
 
-15. Quick Create Dpair（qd）
-    创建、自动批量创建、删除和通配符批量删除差分对。
-    - 选择两根网络：保持手动创建或删除方式。
-    - 选择三根及以上网络：按 P/N 或 +/- 自动识别多组，无法匹配的网络自动忽略。
-    - Batch Create / Batch Delete：输入正负网络通配符，只处理匹配的差分对。
-    - 默认名称会去掉 P/N 或 +/-，例如 DDR3_DQS0_N + DDR3_DQS0_P
-      生成 DP_DDR3_DQS0。
+13. CM Setup（qd）
+    集中创建和删除差分对、Xnet。
+    - Signal Diffpair：两根网络保持手动操作，三根及以上自动识别多组。
+    - Batch Diffpair：输入正负网络通配符，批量创建或删除匹配的差分对。
+    - Batch Delete All：二次确认后删除全部用户差分对，跳过信号模型差分对。
+    - Xnet Create / Delete：连续点选两脚串联器件。
+    - 点击空白位置不会结束 Xnet 命令，只有右键 Done 才会结束并保存。
+    - Xnet Delete All：二次确认后删除全部 Xnet 信号模型并重建连接。`r`n    - Match Group Create/Delete：创建或删除当前等长组。`r`n    - Match Group Delete All：二次确认后删除全部等长组。
+    - 原独立 Creat Xnet、Delete Xnet 菜单项和 cx、dx 快捷键已移除。
 
-16. Auto Adjust Silkscreen（sk）
+14. Auto Adjust Silkscreen（sk）
     一键调整全部 RefDes 和 Value 的丝印字符。
     - 字体使用 0402 文本块，找不到时回退到 3 号文本块。
     - 水平/垂直字符方向按器件方向统一。
@@ -118,10 +105,9 @@ un       Uninstall CL-Skill          CLS_Uninstall
       自定义 Silkscreen 子类。
     - 没有丝印外框的封装会回退到器件本体中心。
 
-17. Rename Pin Number（rp，仅封装/符号编辑器）
+15. Rename Pin Number（rp，仅封装/符号编辑器）
     修改封装或符号的引脚编号。在 PCB Editor 中运行会提示工具仅适用于
     Package Symbol Editor。
-
 
 CL-Skill > Output Tools > Assembly_Outline Data（pd）
     集成版仅输出 02_贴片文件 和 03_板框文件，不执行 Auto Artwork 或 Auto Adjust Silkscreen。位号图、坐标文件、ADT/ADB DXF 均以 PCB 文件名开头。
@@ -150,15 +136,11 @@ CL-Skill > Output Tools > Assembly_Outline Data（pd）
 推荐使用流程
 ------------
 
-创建 Xnet：
-   1. 输入 cx。
-   2. 逐个点选两脚串联器件。
-   3. 右键 Done，等待设计保存和 Xnet 重建完成。
-
-删除 Xnet：
-   1. 输入 dx。
-   2. 逐个点选需要删除 Xnet 的器件。
-   3. 右键 Done，等待设计保存和 Xnet 重建完成。
+创建或删除 Xnet：
+   1. 输入 qd 打开 CM Setup。
+   2. 在 Xnet 区域选择 Create 或 Delete。
+   3. 逐个点选需要处理的器件；点击空白位置不会退出命令。
+   4. 全部完成后右键 Done，等待设计保存和 Xnet 重建。
 
 调整丝印：
    1. 打开需要处理的 PCB。
@@ -169,7 +151,7 @@ CL-Skill > Output Tools > Assembly_Outline Data（pd）
 注意事项
 --------
 1. 执行 Artwork、拼板、元件自动排列或其他批量修改前，请先备份 PCB。
-2. Creat Xnet 和 Delete Xnet 在右键 Done 时会保存设计。
+2. CM Setup 中的 Xnet 操作只有右键 Done 才会结束并保存设计。
 3. 安装、升级、增加 Align Tool 后都需要重新启动 Allegro。
 4. 如果菜单存在但快捷键无效，优先检查 CL-Skill_Shortcuts.il 是否加载，
    并确认快捷键没有被其他 Skill 覆盖。

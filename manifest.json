@@ -1,14 +1,14 @@
 {
-  "product": "CL-Skill",
-  "latestVersion": "2.05",
-  "packageUrl": "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.5.exe?v=982a6a4e4df658845005ad06793f620962d11eda583c720d948665112a73cc5f",
-  "packageUrls": [
-    "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.0.5.exe?v=982a6a4e4df658845005ad06793f620962d11eda583c720d948665112a73cc5f",
-    "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v2.0.5/CL-Skill-Setup-V2.0.5.exe?v=982a6a4e4df658845005ad06793f620962d11eda583c720d948665112a73cc5f",
-    "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.0.5.exe?v=982a6a4e4df658845005ad06793f620962d11eda583c720d948665112a73cc5f",
-    "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.0.5.exe?v=982a6a4e4df658845005ad06793f620962d11eda583c720d948665112a73cc5f"
-  ],
-  "sha256": "982A6A4E4DF658845005AD06793F620962D11EDA583C720D948665112A73CC5F",
-  "publishedAt": "2026-12-09T16:15:00+08:00",
-  "notes": "CL-Skill V2.0.5: replaces Quick Create Dpair with the upgraded differential-pair tool while preserving the qd shortcut and menu entry."
+    "product":  "CL-Skill",
+    "latestVersion":  "2.10",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.1.0.exe?v=45E6F644D2DFE6CD38F29FDA12ED4A30A5C79F80CBBA80093DC57C2ED03364FB",
+    "packageUrls":  [
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.1.0.exe?v=45E6F644D2DFE6CD38F29FDA12ED4A30A5C79F80CBBA80093DC57C2ED03364FB",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v2.1.0/CL-Skill-Setup-V2.1.0.exe?v=45E6F644D2DFE6CD38F29FDA12ED4A30A5C79F80CBBA80093DC57C2ED03364FB",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.1.0.exe?v=45E6F644D2DFE6CD38F29FDA12ED4A30A5C79F80CBBA80093DC57C2ED03364FB",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.1.0.exe?v=45E6F644D2DFE6CD38F29FDA12ED4A30A5C79F80CBBA80093DC57C2ED03364FB"
+                    ],
+    "sha256":  "45E6F644D2DFE6CD38F29FDA12ED4A30A5C79F80CBBA80093DC57C2ED03364FB",
+    "publishedAt":  "2026-12-09T17:47:10+08:00",
+    "notes":  "CL-Skill V2.1.0: integrates Match Group creation and deletion into CM Setup and adds confirmed Delete All actions."
 }

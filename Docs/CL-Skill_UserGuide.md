@@ -1,7 +1,7 @@
 # CL-Skill 详细使用手册
 
 适用环境：Allegro PCB Editor 16.6  
-适用版本：CL-Skill V2.0.5 及以上  
+适用版本：CL-Skill V2.1.0 及以上  
 菜单位置：`CL-Skill`
 
 > 安装、升级或新增 Skill 后，请完全退出 Allegro 再重新启动，使菜单、快捷键和命令重新加载。
@@ -21,17 +21,15 @@
 11. [Create Outline Shape](#9-create-outline-shape)
 12. [Create Panel Artwork](#10-create-panel-artwork)
 13. [Quick Cline Window](#11-quick-cline-window)
-14. [Creat Xnet](#12-creat-xnet)
-15. [Delete Xnet](#13-delete-xnet)
-16. [Quick Arrange Comp](#14-quick-arrange-comp)
-17. [Quick Create Dpair](#15-quick-create-dpair)
-18. [Auto Adjust Silkscreen](#16-auto-adjust-silkscreen)
-19. [Rename Pin Number](#17-rename-pin-number)
-20. [Update](#18-update)
-21. [Help](#19-help)
-22. [Uninstall CL-Skill](#20-uninstall-cl-skill)
-23. [Output Tools](#output-tools)
-24. [高级命令与故障排查](#高级命令与故障排查)
+14. [Quick Arrange Comp](#12-quick-arrange-comp)
+15. [CM Setup](#13-cm-setup)
+16. [Auto Adjust Silkscreen](#14-auto-adjust-silkscreen)
+17. [Rename Pin Number](#15-rename-pin-number)
+18. [Update](#16-update)
+19. [Help](#17-help)
+20. [Uninstall CL-Skill](#18-uninstall-cl-skill)
+21. [Output Tools](#output-tools)
+22. [高级命令与故障排查](#高级命令与故障排查)
 
 ---
 
@@ -64,7 +62,7 @@ C:\Cadence\SPB_Data\pcbenv\PanelLib
 
 ### 自动加载保护
 
-菜单加载时会检查 Xnet、Delete Xnet、Quick Arrange、Quick Dpair 和
+菜单加载时会检查 CM Setup、Quick Arrange 和
 Auto Adjust Silkscreen 的底层函数。发现缺失时会自动补加载对应文件，
 避免出现 `Command not found`。
 
@@ -86,10 +84,8 @@ Auto Adjust Silkscreen 的底层函数。发现缺失时会自动补加载对应
 | `os` | Layout Tools > Create Outline Shape | `outline_shape_create` | 创建板框 Shape |
 | `pa` | Output Tools > Create Panel Artwork | `CLS_CreatePanelArtwork` | 创建拼板 Artwork |
 | `qw` | Layout Tools > Quick Cline Window | `qcw` | 根据 Cline 创建阻焊开窗 |
-| `cx` | Layout Tools > Creat Xnet | `CLS_OpenCreatXnet` | 连续创建 Xnet |
-| `dx` | Layout Tools > Delete Xnet | `CLS_OpenDeleteXnet` | 连续删除 Xnet |
 | `qr` | Layout Tools > Quick Arrange Comp | `CLS_OpenQuickArrange` | 快速分组排列元件 |
-| `qd` | Layout Tools > Quick Create Dpair | `CLS_OpenQuickDpair` | 快速创建差分对 |
+| `qd` | Layout Tools > CM Setup | `CLS_OpenQuickDpair` | 差分对和 Xnet 统一设置 |
 | `sk` | Board Initial Tools > Auto Adjust Silkscreen | `CLS_OpenAutoSilk` | 统一并居中丝印字符 |
 | `rp` | Rename Pin Number | `CLS_RenamePinNumber` / `rpn` | 重命名封装引脚号 |
 | `ud` | Update | `CLS_OpenUpdate` | 检查并下载在线升级包 |
@@ -560,86 +556,7 @@ expansion
 
 ---
 
-## 12. Creat Xnet
-
-**菜单：** `CL-Skill > Layout Tools > Creat Xnet`  
-**快捷键：** `cx`  
-**命令：** `CLS_OpenCreatXnet`；底层命令 `CreatXnet`、`Creat Xnet` 或 `XnetPro`
-
-### 用途
-
-为两脚串联器件创建 Xnet，使工具能够识别器件两侧的独立网络。
-
-### 适用器件
-
-- 必须正好有两个引脚。
-- 引脚编号必须为 `1` 和 `2`。
-- 常见对象包括电阻、电感、磁珠和 0 Ω 连接器件。
-- 不符合条件的器件会被跳过。
-
-### 连续操作步骤
-
-1. 打开 PCB。
-2. 输入 `cx`。
-3. 左键点选一个两脚串联器件。
-4. 工具立即为当前器件设置信号模型，并准备下一次选择。
-5. 继续点选其他器件。
-6. 全部选完后右键打开菜单，选择 `Done`。
-7. 工具保存设计并重建 Xnet。
-8. 查看状态栏中的成功、跳过和 Xnet 数量变化。
-
-### 原理
-
-- 为器件设置信号模型 `resistor50`。
-- 清除可能阻止 Xnet 生成的 `NO_XNET_CONNECTION` 属性。
-- 右键 Done 后执行保存，使 Allegro 16.6 重新建立 Xnet 数据库。
-
-### 注意
-
-- 右键 Done 只用于结束命令，不需要每选一个器件就点 Done。
-- 工具在 Done 时会保存设计。
-- 需要至少一个有引脚 1、2 的两脚器件。
-- 保存失败时，信号模型仍可能已经写入，需要手动保存并重建 Xnet。
-
----
-
-## 13. Delete Xnet
-
-**菜单：** `CL-Skill > Layout Tools > Delete Xnet`  
-**快捷键：** `dx`  
-**命令：** `CLS_OpenDeleteXnet`；底层命令 `DeleteXnet` 或 `Delete Xnet`
-
-### 用途
-
-删除器件上的 Xnet 定义，恢复为普通网络连接。
-
-### 连续操作步骤
-
-1. 打开 PCB。
-2. 输入 `dx`。
-3. 逐个点选需要删除 Xnet 的器件。
-4. 每次点选后，工具立即移除器件的信号模型。
-5. 继续点选其他器件。
-6. 右键 Done。
-7. 工具保存设计并重建 Xnet。
-8. 检查状态栏中的删除列表和 Xnet 数量变化。
-
-### 工具会删除的属性
-
-```text
-SIGNAL_MODEL
-DEFAULT_SIGNAL_MODEL
-```
-
-### 注意
-
-- 没有 `SIGNAL_MODEL` 的器件会被跳过。
-- 右键 Done 会保存当前设计。
-- 删除 Xnet 后，相关等长、拓扑或规则可能需要重新检查。
-
----
-
-## 14. Quick Arrange Comp
+## 12. Quick Arrange Comp
 
 **菜单：** `CL-Skill > Layout Tools > Quick Arrange Comp`  
 **快捷键：** `qr`  
@@ -688,15 +605,15 @@ DEFAULT_SIGNAL_MODEL
 
 ---
 
-## 15. Quick Create Dpair
+## 13. CM Setup
 
-**菜单：** `CL-Skill > Layout Tools > Quick Create Dpair`  
+**菜单：** `CL-Skill > Layout Tools > CM Setup`  
 **快捷键：** `qd`  
 **命令：** `CLS_OpenQuickDpair`；底层命令 `qdp`
 
 ### 用途
 
-创建、自动批量创建、删除和通配符批量删除差分对。
+集中处理差分对和 Xnet 的创建与删除。
 
 ### 操作步骤
 
@@ -714,11 +631,23 @@ DEFAULT_SIGNAL_MODEL
 3. 只创建或删除能够唯一匹配的网络组。
 4. 无法配对、存在歧义或没有对应差分对的网络自动忽略。
 
-#### 方法三：通配符批量创建或删除
+#### 方法三：Xnet 创建或删除
 
+1. 在 Xnet 区域选择 Create 或 Delete。
+2. 连续点选需要创建或删除 Xnet 的两脚串联器件。
+3. 点击空白位置不会退出命令，只有右键 Done 才会结束并保存。
+4. Delete All：连续两次确认后删除全部 Xnet 信号模型并重建连接。
+
+#### 方法四：通配符批量创建或删除差分对
 1. 在 Batch Diffpair 中选择 Create 或 Delete。
 2. 输入正极和负极通配符，例如 `MDP* / MDN*` 或 `*_P / *_N`。
 3. 工具只处理匹配的差分对，不匹配的网络自动忽略。
+4. Delete All：连续两次确认后删除全部用户差分对，信号模型差分对自动跳过。
+
+#### 方法五：Match Group 创建和删除
+- Create：点选或框选网络，右键 Done 后输入等长组名称。
+- Delete：点选等长组中的任意网络，删除当前等长组。
+- Delete All：连续两次确认后删除设计中的全部等长组。
 
 ### 默认名称
 
@@ -738,7 +667,7 @@ USB- + USB+               -> DP_USB
 
 ---
 
-## 16. Auto Adjust Silkscreen
+## 14. Auto Adjust Silkscreen
 
 **菜单：** `CL-Skill > Board Initial Tools > Auto Adjust Silkscreen`  
 **快捷键：** `sk`  
@@ -796,7 +725,7 @@ USB- + USB+               -> DP_USB
 
 ---
 
-## 17. Rename Pin Number
+## 15. Rename Pin Number
 
 **菜单：** 仅封装/符号编辑器显示  
 **快捷键：** `rp`  
@@ -828,7 +757,7 @@ USB- + USB+               -> DP_USB
 
 ---
 
-## 18. Update
+## 16. Update
 
 **菜单：** `CL-Skill > Other > Update`  
 **快捷键：** `ud`  
@@ -882,7 +811,7 @@ USB- + USB+               -> DP_USB
 
 ---
 
-## 19. Help
+## 17. Help
 
 **菜单：** `CL-Skill > Other > Help`  
 **快捷键：** `hp`  
@@ -913,7 +842,7 @@ C:\Cadence\SPB_Data\CL-Skill\Docs\CL-Skill_UserGuide.md
 
 ---
 
-## 20. Uninstall CL-Skill
+## 18. Uninstall CL-Skill
 
 **菜单：** `CL-Skill > Other > Uninstall CL-Skill`  
 **快捷键：** `un`  
