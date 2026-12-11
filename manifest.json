@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "2.10",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.1.0.exe?v=45E6F644D2DFE6CD38F29FDA12ED4A30A5C79F80CBBA80093DC57C2ED03364FB",
+    "latestVersion":  "2.11",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.1.1.exe?v=E0A55039153C61375110045DB57914BF8AB2561AE63FE6AB4A0CF933E5396896",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.1.0.exe?v=45E6F644D2DFE6CD38F29FDA12ED4A30A5C79F80CBBA80093DC57C2ED03364FB",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v2.1.0/CL-Skill-Setup-V2.1.0.exe?v=45E6F644D2DFE6CD38F29FDA12ED4A30A5C79F80CBBA80093DC57C2ED03364FB",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.1.0.exe?v=45E6F644D2DFE6CD38F29FDA12ED4A30A5C79F80CBBA80093DC57C2ED03364FB",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.1.0.exe?v=45E6F644D2DFE6CD38F29FDA12ED4A30A5C79F80CBBA80093DC57C2ED03364FB"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.1.1.exe?v=E0A55039153C61375110045DB57914BF8AB2561AE63FE6AB4A0CF933E5396896",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v2.1.1/CL-Skill-Setup-V2.1.1.exe?v=E0A55039153C61375110045DB57914BF8AB2561AE63FE6AB4A0CF933E5396896",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.1.1.exe?v=E0A55039153C61375110045DB57914BF8AB2561AE63FE6AB4A0CF933E5396896",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.1.1.exe?v=E0A55039153C61375110045DB57914BF8AB2561AE63FE6AB4A0CF933E5396896"
                     ],
-    "sha256":  "45E6F644D2DFE6CD38F29FDA12ED4A30A5C79F80CBBA80093DC57C2ED03364FB",
-    "publishedAt":  "2026-12-09T17:47:10+08:00",
-    "notes":  "CL-Skill V2.1.0: integrates Match Group creation and deletion into CM Setup and adds confirmed Delete All actions."
+    "sha256":  "E0A55039153C61375110045DB57914BF8AB2561AE63FE6AB4A0CF933E5396896",
+    "publishedAt":  "2026-12-11T17:17:35+08:00",
+    "notes":  "CL-Skill V2.1.1: integrates Manufacture Output, including BOM, silkscreen, drill, artwork, placement and outline outputs."
 }
