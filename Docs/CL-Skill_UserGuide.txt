@@ -1,177 +1,232 @@
-CL-Skill 用户手册
-=================
+# CL-Skill V2.2.3 用户手册
 
-适用范围
---------
-本手册适用于 Allegro PCB Editor 16.6 中的 CL-Skill V2.1.0。
-安装或升级后请完全退出 Allegro，再重新启动，使菜单和快捷键重新加载。
+适用环境：Allegro PCB Editor 16.6  
+作者：Chen Long
 
+## 1. 安装与升级
 
-快捷键总览
-----------
-在 Allegro 画布中直接输入以下按键，不需要按回车。
+1. 保存并关闭全部 Allegro 窗口。
+2. 运行 `CL-Skill-Setup-V2.2.1.exe`。
+3. 使用原有安装目录，例如 `C:\Cadence\SPB_Data\CL-Skill`。
+4. 完成授权后重新启动 Allegro。
 
-快捷键   菜单名称                    底层命令
-aw       Board Initial Tools/Auto Artwork  CLS_AutoArtwork
-pd       CL-Skill > Output Tools > Assembly_Outline Data  CLS_ProductionData
-pc       Board Initial Tools/Paste Color  CLS_PasteColor
-al       Other/Align Tool            CLS_AlignTool / zmalign
-cy       Other/Copy Color            colorcopy
-ct       Layout Tools/Place Chinese Text  acn
-pp       Layout Tools/Cline to Shape  c2s
-av       Layout Tools/Auto Place Via  zadv
-xc       Layout Tools/Cline Cut  cline_segs_cut
-os       Layout Tools/Create Outline Shape  outline_shape_create
-pa       Output Tools/Create Panel Artwork  CLS_CreatePanelArtwork
-qw       Layout Tools/Quick Cline Window  qcw
-qr       Layout Tools/Quick Arrange Comp  CLS_OpenQuickArrange
-qd       Layout Tools/CM Setup  CLS_OpenQuickDpair
-sk       Board Initial Tools/Auto Adjust Silkscreen  CLS_OpenAutoSilk
-rp       Rename Pin Number           CLS_RenamePinNumber
-ud       Update                      CLS_OpenUpdate
-la       Get License / Activation  CLS_OpenActivation
-hp       Help                        CLS_Help
-un       Uninstall CL-Skill          CLS_Uninstall
+CL-Skill 自有 Skill 为明文源码，安装后可直接查看和修改。历史第三方工具继续保持原加密格式，由各工具自己的密码加载。
 
-快捷键说明：
-1. 快捷键统一为小写字母，在 PCB 画布中直接输入。
-2. 原有快捷键保持不变；新增 Align Tool 的 al。
-3. rp 只在封装/符号编辑器中执行；在 PCB Editor 中运行会给出提示。
-4. 如果快捷键与个人环境中的其他 Skill 冲突，可在以下文件中修改：
-   CL-Skill\Shortcuts\CL-Skill_Shortcuts.il
-5. 菜单会自动检查并补加载快速排列、差分对和丝印模块，
-   即使其他电脑的 allegro.ilinit 不完整，也不会直接出现 Command not found。
-   自 1.6.19 起，菜单直接调用工具函数，不再通过 axlShell 二次转发。
-   自 1.6.20 起，Done、取消和空选择都会清理选择状态并结束命令。
+## 2. 主菜单
 
+### Board Initial Tools
 
-菜单功能说明
-------------
+- Auto Artwork
+- Fabrication Setup
+- Paste Color
+- Auto Adjust Silkscreen
 
-1. Auto Artwork（aw）
-   自动创建光绘 Film 定义。
-   建议先备份 PCB，并确认 NC Drill 数据已生成。执行后检查
-   Setup > Artwork 中的 Film 是否完整。
+### Layout Tools
 
-2. Paste Color（pc）
-   将已保存的图层颜色方案应用到当前 PCB。
+- Cline to Shape
+- Auto Place Via
+- Cline Cut
+- Create Outline Shape
+- Quick Arrange Comp
+- Pin Align
+- CM Setup
+- Quick Cline Window
+- Place Chinese Text
+- copper_void
 
-3. Align Tool（al）
-   打开 Align Tool 对齐工具，也可以直接输入命令 zmalign。
-   工具说明以界面提示为准；执行移动或对齐前建议备份 PCB。
+### Manufacture Output
 
-4. Copy Color（cy）
-   将当前 PCB 的图层颜色方案保存为 MyColor.il，供其他设计使用。
+命令：`MO` 或 `mo`
 
-5. Place Chinese Text（ct）
-   在 PCB 中放置中文文字。
+初始化设置：
 
-6. Cline to Shape（pp）
-   将选中的 Cline 或 Cline 线段转换为 Shape。
+- 光绘层设置
+- 自动丝印调整
+- 拼版设置
+- 工艺设置
 
-7. Auto Place Via（av）
-   按工具提示自动放置过孔。
+资料输出：
 
-8. Cline Cut（xc）
-   按工具提示切割 Cline。
+- Drill Output
+- Gerber Output
+- Place Output
+- BOM Output
+- Board Outline
+- Silkscreen Drawing
+- Production Output
 
-9. Create Outline Shape（os）
-   按工具提示创建板框 Shape。
+### Other
 
-10. Create Panel Artwork（pa）
-    创建拼板 Artwork。执行前确认 PanelLib 中的 .bsm、.dra 和 .pad 文件完整。
+- Align Tool
+- Copy Color
+- License / Activation
+- Update
+- Help
+- Uninstall CL-Skill
 
-11. Quick Cline Window（qw）
-    根据选中的 Cline 或 Cline 线段创建阻焊开窗 Shape。
+符号编辑器菜单：
 
-12. Quick Arrange Comp（qr）
-    按 RefDes 前缀快速排列元件。先按工具提示选择需要处理的元件。
+- Rename Pin Number
 
-13. CM Setup（qd）
-    集中创建和删除差分对、Xnet。
-    - Signal Diffpair：两根网络保持手动操作，三根及以上自动识别多组。
-    - Batch Diffpair：输入正负网络通配符，批量创建或删除匹配的差分对。
-    - Batch Delete All：二次确认后删除全部用户差分对，跳过信号模型差分对。
-    - Xnet Create / Delete：连续点选两脚串联器件。
-    - 点击空白位置不会结束 Xnet 命令，只有右键 Done 才会结束并保存。
-    - Xnet Delete All：二次确认后删除全部 Xnet 信号模型并重建连接。`r`n    - Match Group Create/Delete：创建或删除当前等长组。`r`n    - Match Group Delete All：二次确认后删除全部等长组。
-    - 原独立 Creat Xnet、Delete Xnet 菜单项和 cx、dx 快捷键已移除。
+## 3. Manufacture Output
 
-14. Auto Adjust Silkscreen（sk）
-    一键调整全部 RefDes 和 Value 的丝印字符。
-    - 字体使用 0402 文本块，找不到时回退到 3 号文本块。
-    - 水平/垂直字符方向按器件方向统一。
-    - 以 Label Tune 的 Silkscreen 外框逻辑计算中心，支持顶层、底层和
-      自定义 Silkscreen 子类。
-    - 没有丝印外框的封装会回退到器件本体中心。
+### 工艺设置
 
-15. Rename Pin Number（rp，仅封装/符号编辑器）
-    修改封装或符号的引脚编号。在 PCB Editor 中运行会提示工具仅适用于
-    Package Symbol Editor。
+点击“工艺设置”会直接打开 Fabrication Setup。可在其中设置：
 
-CL-Skill > Output Tools > Assembly_Outline Data（pd）
-    集成版仅输出 02_贴片文件 和 03_板框文件，不执行 Auto Artwork 或 Auto Adjust Silkscreen。位号图、坐标文件、ADT/ADB DXF 均以 PCB 文件名开头。
-    不再创建 01_制版文件，不生成制版 Gerber 或钻孔资料。
+- 板框和工艺图框
+- 叠层与过孔剖面
+- 钻孔表排列
+- 制板工艺说明
+- 尺寸标注
+- IPC 等级、表面处理和阻焊/丝印颜色
 
-维护功能
---------
+### 钻孔输出
 
-1. Update（ud）
-   菜单路径：CL-Skill > Other > Update
-   稳定入口为 CLS_OpenUpdate；会自动搜索常见安装目录并启动更新界面。
-   如果更新脚本缺失，会提示重新安装；网络检查失败会显示错误信息。
-   检查 GitHub 在线清单并下载最新安装程序。
-   下载完成后先校验 SHA256，再保存到 CL-Skill\Downloads。
-   请关闭 Allegro 后运行下载的安装程序，安装完成再重新启动 Allegro。
+钻孔使用独立的 `CLS_DrillOutput`，直接调用 Allegro 原生 `nctape/ncroute`，不依赖 EDA365 钻孔函数。
 
-2. Help（hp）
-   菜单路径：CL-Skill > Other > Help
-   打开本用户手册。
+输出目录：
 
-3. Uninstall CL-Skill（un）
-   菜单路径：CL-Skill > Other > Uninstall CL-Skill
-   删除 CL-Skill 文件及 Allegro 启动加载配置。执行后重新启动 Allegro。
+```text
+<PCB>_Production/01_制版文件/
+```
 
+固定输出四个文件：
 
-推荐使用流程
-------------
+```text
+<PCB>.drl
+<PCB>.rou
+nc_param.txt
+nc_tools_auto.txt
+```
 
-创建或删除 Xnet：
-   1. 输入 qd 打开 CM Setup。
-   2. 在 Xnet 区域选择 Create 或 Delete。
-   3. 逐个点选需要处理的器件；点击空白位置不会退出命令。
-   4. 全部完成后右键 Done，等待设计保存和 Xnet 重建。
+校验规则：
 
-调整丝印：
-   1. 打开需要处理的 PCB。
-   2. 输入 sk。
-   3. 等待完成提示，并检查 RefDes、Value 和失败数量。
+- `.drl/.rou` 必须存在且内容非空，兼容系统 TSD 加密。
+- `nc_param.txt` 必须包含 Enhanced Excellon 参数。
+- `nc_tools_auto.txt` 必须包含有效 `Txx` 刀具声明。
 
+如果原生自动刀具表不存在，会从 `ncdrill.log` 的刀具表生成。
 
-注意事项
---------
-1. 执行 Artwork、拼板、元件自动排列或其他批量修改前，请先备份 PCB。
-2. CM Setup 中的 Xnet 操作只有右键 Done 才会结束并保存设计。
-3. 安装、升级、增加 Align Tool 后都需要重新启动 Allegro。
-4. 如果菜单存在但快捷键无效，优先检查 CL-Skill_Shortcuts.il 是否加载，
-   并确认快捷键没有被其他 Skill 覆盖。
-5. 如果 Help 窗口提示手册缺失，请重新安装 CL-Skill 1.6.20 或更高版本。
+### 一键输出
 
+“Production Output”依次执行：
 
-文件位置
---------
-安装根目录：
-   C:\Cadence\SPB_Data\CL-Skill
+1. 光绘层设置
+2. 自动丝印调整
+3. 钻孔文件输出
+4. 光绘文件输出
+5. 板框文件输出
+6. 坐标文件输出
+7. BOM 输出
+8. 丝印图输出
 
-快捷键：
-   C:\Cadence\SPB_Data\CL-Skill\Shortcuts\CL-Skill_Shortcuts.il
+任一步骤失败时流程停止，并显示失败步骤。
 
-用户手册：
-   C:\Cadence\SPB_Data\CL-Skill\Docs\CL-Skill_UserGuide.txt
-   C:\Cadence\SPB_Data\CL-Skill\Docs\CL-Skill_UserGuide.md
+### 丝印文件输出
 
-Allegro 启动配置：
-   C:\Cadence\SPB_Data\pcbenv\allegro.ilinit
+- 丝印 PDF 使用彩色模式，不再强制黑白。
+- 文字作为彩色矢量内容导出。
+- PDF Film 同时包含顶层/底层焊盘、阻焊和钢网开窗；过孔不导出，颜色调整只作用于临时 PDF 板。
+- 丝印图仅输出 SST_REF 和 SSB_REF，不输出 SST_VAL、SSB_VAL。
+- 输出时关闭对象自定义颜色，避免网络、器件或焊盘的高亮色混入丝印图。
+- 焊盘和丝印图形统一使用浅灰色，REF DES 字符使用深绿色。
 
+## 4. QuickGrids
 
-Design By Chen Long
+QuickGrids 随 CL-Skill 自动加载，不增加菜单项。
+
+```text
+g 0.1
+g 1
+g 2
+G 0.5
+```
+
+数值使用当前设计单位。
+
+## 5. 快捷键
+
+| 快捷键 | 功能 |
+| --- | --- |
+| `la` | 授权与激活 |
+| `hp` | 帮助 |
+| `aw` | Auto Artwork |
+| `pc` | Paste Color |
+| `al` | Align Tool |
+| `cy` | Copy Color |
+| `ct` | Place Chinese Text |
+| `pp` | Cline to Shape |
+| `av` | Auto Place Via |
+| `xc` | Cline Cut |
+| `os` | Create Outline Shape |
+| `qw` | Quick Cline Window |
+| `qr` | Quick Arrange Comp |
+| `dq` | Pin Align |
+| `qd` | CM Setup |
+| `sk` | Auto Silkscreen |
+| `rp` | Rename Pin Number |
+| `ud` | 更新 |
+| `un` | 卸载 |
+
+### 自动丝印调整
+
+- 自动丝印恢复为原有 CL-Skill 调整方案，不再调用 Label Tune。
+- 文字使用器件实际旋转角度，大型方形 IC 的 90° 字符顺时针旋转 90°。
+- 字符以完整丝印外框中心为正中心，并统一使用 0402 文字块。
+## 6. 目录与备份
+
+主要目录：
+
+```text
+ProductionData/
+DrillOutput/
+FabricationSetup/
+QuickGrids/
+QuickDiffpair/
+QuickArrangeComponents/
+SilkAdjust/
+CopperVoid/
+AutoArtwork/
+```
+
+升级前的安装内容会保存到：
+
+```text
+Backups/
+```
+
+## 7. 常见问题
+
+### Skill 未加载
+
+关闭 Allegro 后重新启动。检查：
+
+```text
+<DataRoot>/pcbenv/allegro.ilinit
+```
+
+其中应包含 CL-Skill 启动标记和模块加载项。
+
+### QuickGrids 命令不存在
+
+重新启动 Allegro，并确认安装目录中存在：
+
+```text
+QuickGrids/quick_grids.il
+```
+
+### 钻孔校验失败
+
+检查四个输出文件是否存在。系统加密的 `.drl/.rou` 只检查内容非空；`nc_tools_auto.txt` 必须包含 `T01` 等刀具声明。
+
+### 工艺设置打不开
+
+确认：
+
+```text
+FabricationSetup/FabricationSetup.il
+FabricationSetup/FabricationSetup.form
+```
+
+两个文件均存在。

@@ -201,78 +201,107 @@ errset(load("$skillRootForward/ClineCut/cline_segs_cut.il" "www.allegro-skill.co
 errset(load("$skillRootForward/RenamePinNumber/x_rename_pin_number.il" "www.eda365.com") "eda365.com")
 errset(load("$skillRootForward/OutlineShapeCreate/outline_shape_create.il" "www.allegro-skill.com") "www.allegro-skill.com")
 errset(load("$skillRootForward/CreatePanelArtwork/maedge.ile" "maedge") "maedge")
-errset(load("$skillRootForward/QuickClineWindow/quick_cline_window.il") "clskill")
+errset(load("$skillRootForward/QuickClineWindow/quick_cline_window.il") "clskill-qcw")
 errset(load("$skillRootForward/XnetPro/XnetPro.il") "clskill-xnetpro")
 errset(load("$skillRootForward/DeleteXnet/DeleteXnet.il") "clskill-deletexnet")
 errset(load("$skillRootForward/PlaceChineseText/db_add_chinese_eng.ile" "db") "db")
-errset(load("$skillRootForward/PasteColor/MyColor.il") "clskill")
-errset(load("$skillRootForward/CopyColor/zs_design_color_copy.il") "clskill")
-errset(load("$skillRootForward/AutoArtwork/Auto_artwork.il") "clskill")
+errset(load("$skillRootForward/PasteColor/MyColor.il") "clskill-pastecolor")
+errset(load("$skillRootForward/CopyColor/zs_design_color_copy.il") "clskill-copycolor")
+errset(load("$skillRootForward/AutoArtwork/Auto_artwork.il") "clskill-autoartwork")
 errset(load("$skillRootForward/QuickArrangeComponents/quick_arrange_components.il") "clskill-qac")
 errset(load("$skillRootForward/QuickDiffpair/quick_diffpair.il") "clskill-qdp")
 when(errset(loadi("$skillRootForward/AlignTool/Align_Tool.zsking" "zsking") "clskill-aligntool") CLS_AlignToolLoaded = t)
 errset(load("$skillRootForward/Updater/CL-Skill_Update.il") "clskill-update")
 errset(load("$skillRootForward/SilkAdjust/CL-Skill_SilkAdjust.il") "clskill-autosilk")
+errset(load("$skillRootForward/CopperVoid/copper_void.il") "clskill-coppervoid")
+errset(load("$skillRootForward/DrillOutput/CLS_DrillOutput.il") "clskill-drilloutput")
+errset(load("$skillRootForward/QuickGrids/quick_grids.il") "clskill-quickgrids")
+errset(load("$skillRootForward/ProductionData/CLS_ProductionData.il") "clskill-production")
+errset(load("$skillRootForward/FabricationSetup/FabricationSetup.il") "clskill-fabrication")
 errset(load("$skillRootForward/AutoArtwork/CL-Skill_Menu.il") "clskill-menu")
 "@
 
+    $initText = [IO.File]::ReadAllText($initFile)
+    $initLines = @($initText -split "\r?\n")
+    $managedStart = -1
+    for ($index = 0; $index -lt $initLines.Count; $index++) {
+        if ($initLines[$index].IndexOf($script:StartupMarker, [StringComparison]::Ordinal) -ge 0) {
+            $managedStart = $index
+            break
+        }
+    }
+
+    $managedEnd = -1
+    if ($managedStart -ge 0) {
+        for ($index = $managedStart; $index -lt $initLines.Count; $index++) {
+            if ($initLines[$index].IndexOf(
+                "AutoArtwork/CL-Skill_Menu.il",
+                [StringComparison]::OrdinalIgnoreCase
+            ) -ge 0) {
+                $managedEnd = $index
+                break
+            }
+        }
+    }
+
+    Backup-File $initFile | Out-Null
+    $blockLines = @($block.Replace("`n", "`r`n") -split "\r\n")
+    if ($managedStart -ge 0 -and $managedEnd -ge $managedStart) {
+        $updatedLines = @()
+        if ($managedStart -gt 0) {
+            $updatedLines += $initLines[0..($managedStart - 1)]
+        }
+        $updatedLines += $blockLines
+        if ($managedEnd + 1 -lt $initLines.Count) {
+            $updatedLines += $initLines[($managedEnd + 1)..($initLines.Count - 1)]
+        }
+    }
+    else {
+        $updatedLines = @($initLines) + @("") + $blockLines
+    }
+    [IO.File]::WriteAllText(
+        $initFile,
+        (($updatedLines -join "`r`n").TrimEnd() + "`r`n"),
+        [Text.Encoding]::ASCII
+    )
+
     $findstr = Join-Path $env:WINDIR "System32\findstr.exe"
-    $markerProbe = & $findstr /C:$script:StartupMarker $initFile 2>$null
-    $hasMarker = $LASTEXITCODE -eq 0
-    if (-not $hasMarker) {
-        Backup-File $initFile | Out-Null
-        $blockFile = Join-Path ([IO.Path]::GetTempPath()) (
-            "CL-Skill-Startup-" + [Guid]::NewGuid().ToString("N") + ".il"
-        )
-        try {
-            [IO.File]::WriteAllText(
-                $blockFile,
-                ("`r`n" + $block.Replace("`n", "`r`n") + "`r`n"),
-                [Text.Encoding]::ASCII
-            )
-            $appendCommand = 'type "' + $blockFile + '" >> "' + $initFile + '"'
-            & "$env:ComSpec" /d /c $appendCommand | Out-Null
-            if ($LASTEXITCODE -ne 0) {
-                throw "cmd.exe append failed with exit code $LASTEXITCODE."
-            }
-        }
-        finally {
-            Remove-Item -LiteralPath $blockFile -Force -ErrorAction SilentlyContinue
-        }
-    }
-
-    $edaProbe = & $findstr /C:"EDA365_Skill_Load.il" $initFile 2>$null
-    if ($LASTEXITCODE -ne 0) {
-        $edaBlock = @'
-when(getShellEnvVar("EDA365_SKILL")
-    errset(loadi(strcat(axlOSSlash(getShellEnvVar("EDA365_SKILL")),"EDA365_Skill_Load.il"),"eda365.com"))
-)
-'@
-        $edaFile = Join-Path ([IO.Path]::GetTempPath()) (
-            "CL-Skill-EDA365-" + [Guid]::NewGuid().ToString("N") + ".il"
-        )
-        try {
-            [IO.File]::WriteAllText(
-                $edaFile,
-                ("`r`n" + $edaBlock.Replace("`n", "`r`n")),
-                [Text.Encoding]::ASCII
-            )
-            $appendCommand = 'type "' + $edaFile + '" >> "' + $initFile + '"'
-            & "$env:ComSpec" /d /c $appendCommand | Out-Null
-            if ($LASTEXITCODE -ne 0) {
-                throw "Failed to append the EDA365 startup line."
-            }
-        }
-        finally {
-            Remove-Item -LiteralPath $edaFile -Force -ErrorAction SilentlyContinue
-        }
-    }
-
     $finalProbe = & $findstr /C:$script:StartupMarker $initFile 2>$null
     if ($LASTEXITCODE -ne 0) {
         throw "Allegro startup registration could not be verified: $initFile"
     }
     return $initFile
+}
+
+function Remove-UnexpectedSkillSources {
+    param(
+        [string]$InstallRoot,
+        [string]$PayloadRoot
+    )
+
+    $skillExtensions = @(".il", ".ile", ".zsking")
+    $expectedFiles = @{}
+    foreach ($payloadFile in Get-ChildItem -LiteralPath $PayloadRoot -Recurse -File) {
+        if ($skillExtensions -notcontains $payloadFile.Extension.ToLowerInvariant()) {
+            continue
+        }
+        $relativePath = $payloadFile.FullName.Substring(
+            $PayloadRoot.Length
+        ).TrimStart("\", "/")
+        $expectedFiles[$relativePath.ToLowerInvariant()] = $true
+    }
+
+    foreach ($installedFile in Get-ChildItem -LiteralPath $InstallRoot -Recurse -File) {
+        if ($skillExtensions -notcontains $installedFile.Extension.ToLowerInvariant()) {
+            continue
+        }
+        $relativePath = $installedFile.FullName.Substring(
+            $InstallRoot.Length
+        ).TrimStart("\", "/")
+        if (-not $expectedFiles.ContainsKey($relativePath.ToLowerInvariant())) {
+            Remove-Item -LiteralPath $installedFile.FullName -Force
+        }
+    }
 }
 
 function Install-Payload {
@@ -297,12 +326,29 @@ function Install-Payload {
         Expand-Archive -LiteralPath $Payload -DestinationPath $payloadRoot -Force
 
         foreach ($requiredFile in @(
-            "CL-Skill_Paths.il",
             "AutoArtwork\CL-Skill_Menu.il",
             "Docs\CL-Skill_UserGuide.txt",
-            "Docs\CL-Skill_UserGuide.md",
+            "Docs\CL-Skill_UserGuide.md.txt",
+            "Docs\CL-Skill-一键输出生产资料说明.md",
+            "Docs\CL-Skill-一键输出生产资料说明.txt",
+            "Help\CL-Skill_Help.zh-CN.dat",
             "SilkAdjust\CL-Skill_SilkAdjust.il",
+            "CopperVoid\copper_void.il",
+            "PinAlign\pin_align.il",
+            "ProductionData\CLS_ProductionData.il",
+            "ProductionData\CLS_ProductionData.form",
+            "ProductionData\CLS_ProductionData_Helper.ps1",
+            "ProductionData\README.md",
+            "FabricationSetup\FabricationSetup.il",
+            "FabricationSetup\FabricationSetup.form",
             "AlignTool\Align_Tool.zsking",
+            "AutoPlaceVia\zsking_autovia_tool.zsking",
+            "ClineCut\cline_segs_cut.il",
+            "ClineToShape\x_cline2shape.il",
+            "CreatePanelArtwork\maedge.ile",
+            "OutlineShapeCreate\outline_shape_create.il",
+            "PlaceChineseText\db_add_chinese_eng.ile",
+            "RenamePinNumber\x_rename_pin_number.il",
             "XnetPro\XnetPro.il",
             "DeleteXnet\DeleteXnet.il",
             "Updater\CL-Skill_Updater.ps1",
@@ -358,6 +404,19 @@ function Install-Payload {
         Get-ChildItem -LiteralPath $payloadRoot -Force | ForEach-Object {
             Copy-Item -LiteralPath $_.FullName -Destination $DestinationRoot -Recurse -Force
         }
+
+        foreach ($obsoleteFile in @(
+            "ProductionData\CLS_NativeDrillLegend.ps1",
+            "ProductionData\CLSInputWait.dll",
+            "Docs\CL-Skill_UserGuide.md",
+            "Help\CL-Skill_Help.form"
+        )) {
+            $path = Join-Path $DestinationRoot $obsoleteFile
+            if (Test-Path -LiteralPath $path -PathType Leaf) {
+                Remove-Item -LiteralPath $path -Force
+            }
+        }
+        Remove-UnexpectedSkillSources $DestinationRoot $payloadRoot
 
         Write-SkillPaths $DestinationRoot $DataRoot
         $initFile = Register-Startup $DestinationRoot $DataRoot
@@ -786,35 +845,12 @@ function Show-Installer {
         if ($script:activationLocked) {
             return
         }
-        try {
-            $targetRoot = Normalize-InstallRoot $pathBox.Text
-            $targetLicense = Join-Path $targetRoot "License\license.json"
-            $check = Invoke-LicenseTool $licenseExe @(
-                "--check",
-                "--json"
-            ) $targetLicense
-            if ($check.licensed) {
-                $script:installerActivated = $true
-                $licenseStatus.ForeColor = $green
-                $licenseStatus.Text = "当前安装目录已有有效授权，可以直接安装。"
-                $installButton.Enabled = $true
-                $installButton.Text = "开始安装"
-            }
-            else {
-                $script:installerActivated = $false
-                $licenseStatus.ForeColor = $amber
-                $licenseStatus.Text = "尚未激活，请先输入激活码。"
-                $installButton.Enabled = $false
-                $installButton.Text = "请先激活"
-            }
-        }
-        catch {
-            $script:installerActivated = $false
-            $licenseStatus.ForeColor = [Drawing.Color]::FromArgb(255, 145, 120)
-            $licenseStatus.Text = "授权状态检查失败：$($_.Exception.Message)"
-            $installButton.Enabled = $false
-            $installButton.Text = "请先激活"
-        }
+        # A previous license file must not bypass activation in this installer run.
+        $script:installerActivated = $false
+        $licenseStatus.ForeColor = $amber
+        $licenseStatus.Text = "尚未激活，请先输入本次安装的激活码。"
+        $installButton.Enabled = $false
+        $installButton.Text = "请先激活"
     }
 
     $copyMachine.Add_Click({
@@ -1045,29 +1081,21 @@ try {
             Expand-Archive -LiteralPath $PayloadPath -DestinationPath $quietLicenseRoot -Force
             $quietLicenseExe = Join-Path $quietLicenseRoot "License\CL-Skill_License.exe"
             $targetRoot = Normalize-InstallRoot $InstallRoot
-            $targetLicense = Join-Path $targetRoot "License\license.json"
-            $licenseCheck = Invoke-LicenseTool $quietLicenseExe @(
-                "--check",
+            if (-not $ActivationKey) {
+                throw (
+                    "This installation requires an activation key. Run the graphical " +
+                    "installer and enter an activation key, or provide " +
+                    "-ActivationKey for unattended installation."
+                )
+            }
+            $pendingLicense = Join-Path $quietLicenseRoot "License\pending-license.json"
+            $activation = Invoke-LicenseTool $quietLicenseExe @(
+                "--activate",
+                $ActivationKey,
                 "--json"
-            ) $targetLicense
-            $pendingLicense = $null
-            if (-not $licenseCheck.licensed) {
-                if (-not $ActivationKey) {
-                    throw (
-                        "This installation is not activated. Run the graphical " +
-                        "installer and enter an activation key, or provide " +
-                        "-ActivationKey for unattended installation."
-                    )
-                }
-                $pendingLicense = Join-Path $quietLicenseRoot "License\pending-license.json"
-                $activation = Invoke-LicenseTool $quietLicenseExe @(
-                    "--activate",
-                    $ActivationKey,
-                    "--json"
-                ) $pendingLicense
-                if (-not $activation.licensed) {
-                    throw "The activation key is invalid for this machine and CL-Skill."
-                }
+            ) $pendingLicense
+            if (-not $activation.licensed) {
+                throw "The activation key is invalid for this machine and CL-Skill."
             }
 
             $result = Install-Payload $PayloadPath $targetRoot

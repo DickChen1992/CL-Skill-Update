@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "2.11",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.1.1.exe?v=E0A55039153C61375110045DB57914BF8AB2561AE63FE6AB4A0CF933E5396896",
+    "latestVersion":  "2.23",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.2.3.exe?v=9D173BCC18A859512DE155DAE9FE46E6A22B90CD6E9DE9773B0B902B1B923B3B",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.1.1.exe?v=E0A55039153C61375110045DB57914BF8AB2561AE63FE6AB4A0CF933E5396896",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v2.1.1/CL-Skill-Setup-V2.1.1.exe?v=E0A55039153C61375110045DB57914BF8AB2561AE63FE6AB4A0CF933E5396896",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.1.1.exe?v=E0A55039153C61375110045DB57914BF8AB2561AE63FE6AB4A0CF933E5396896",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.1.1.exe?v=E0A55039153C61375110045DB57914BF8AB2561AE63FE6AB4A0CF933E5396896"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.2.3.exe?v=9D173BCC18A859512DE155DAE9FE46E6A22B90CD6E9DE9773B0B902B1B923B3B",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v2.2.3/CL-Skill-Setup-V2.2.3.exe?v=9D173BCC18A859512DE155DAE9FE46E6A22B90CD6E9DE9773B0B902B1B923B3B",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.2.3.exe?v=9D173BCC18A859512DE155DAE9FE46E6A22B90CD6E9DE9773B0B902B1B923B3B",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.2.3.exe?v=9D173BCC18A859512DE155DAE9FE46E6A22B90CD6E9DE9773B0B902B1B923B3B"
                     ],
-    "sha256":  "E0A55039153C61375110045DB57914BF8AB2561AE63FE6AB4A0CF933E5396896",
-    "publishedAt":  "2026-12-11T17:17:35+08:00",
-    "notes":  "CL-Skill V2.1.1: integrates Manufacture Output, including BOM, silkscreen, drill, artwork, placement and outline outputs."
+    "sha256":  "9D173BCC18A859512DE155DAE9FE46E6A22B90CD6E9DE9773B0B902B1B923B3B",
+    "publishedAt":  "2026-12-15T09:33:28+08:00",
+    "notes":  "CL-Skill V2.2.3: QuickGrids shortcuts changed to g/G."
 }
