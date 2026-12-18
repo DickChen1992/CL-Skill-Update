@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "2.24",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.2.4.exe?v=3544BBE1732A60584E36D317200B4247229EA574AC2C6E0BB20D6C2792C7EB24",
+    "latestVersion":  "2.28",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/=FF7C7554ABA7D520D45F8A52EF56E2ED7F691CCB9CCE4E64AC1A859477713D8C",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.2.4.exe?v=3544BBE1732A60584E36D317200B4247229EA574AC2C6E0BB20D6C2792C7EB24",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v2.2.4/CL-Skill-Setup-V2.2.4.exe?v=3544BBE1732A60584E36D317200B4247229EA574AC2C6E0BB20D6C2792C7EB24",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.2.4.exe?v=3544BBE1732A60584E36D317200B4247229EA574AC2C6E0BB20D6C2792C7EB24",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.2.4.exe?v=3544BBE1732A60584E36D317200B4247229EA574AC2C6E0BB20D6C2792C7EB24"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/=FF7C7554ABA7D520D45F8A52EF56E2ED7F691CCB9CCE4E64AC1A859477713D8C",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v2.2.8/=FF7C7554ABA7D520D45F8A52EF56E2ED7F691CCB9CCE4E64AC1A859477713D8C",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/=FF7C7554ABA7D520D45F8A52EF56E2ED7F691CCB9CCE4E64AC1A859477713D8C",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/=FF7C7554ABA7D520D45F8A52EF56E2ED7F691CCB9CCE4E64AC1A859477713D8C"
                     ],
-    "sha256":  "3544BBE1732A60584E36D317200B4247229EA574AC2C6E0BB20D6C2792C7EB24",
-    "publishedAt":  "2026-12-17T22:06:57+08:00",
-    "notes":  "CL-Skill V2.2.4: Fabrication Setup now generates and arranges native drill tables."
+    "sha256":  "FF7C7554ABA7D520D45F8A52EF56E2ED7F691CCB9CCE4E64AC1A859477713D8C",
+    "publishedAt":  "2026-12-18T15:49:34+08:00",
+    "notes":  "CL-Skill V2.2.8\n- 全部菜单中文化并重新分级，删除 Align Tool，器件聚拢快捷键改为 ds\n- 自动调整丝印固定为水平/垂直方向，底层不镜像，竖向字母在下、数字在上\n- 丝印图改用临时 PDF Film，不修改原 Gerber Film 设置\n- 集成钻孔表、iBOM、引脚对齐、铜皮避让等功能"
 }
