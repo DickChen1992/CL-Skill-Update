@@ -1,14 +1,14 @@
 {
     "product":  "CL-Skill",
-    "latestVersion":  "2.28",
-    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.2.8.exe?v=FF7C7554ABA7D520D45F8A52EF56E2ED7F691CCB9CCE4E64AC1A859477713D8C",
+    "latestVersion":  "2.30",
+    "packageUrl":  "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.3.0.exe?v=c1da88bfcfb49c8c7abdeeac9ee6b9f97882a3e10d77e4f31f016314680d192e",
     "packageUrls":  [
-                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.2.8.exe?v=FF7C7554ABA7D520D45F8A52EF56E2ED7F691CCB9CCE4E64AC1A859477713D8C",
-                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v2.2.8/CL-Skill-Setup-V2.2.8.exe?v=FF7C7554ABA7D520D45F8A52EF56E2ED7F691CCB9CCE4E64AC1A859477713D8C",
-                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.2.8.exe?v=FF7C7554ABA7D520D45F8A52EF56E2ED7F691CCB9CCE4E64AC1A859477713D8C",
-                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.2.8.exe?v=FF7C7554ABA7D520D45F8A52EF56E2ED7F691CCB9CCE4E64AC1A859477713D8C"
+                        "https://raw.githubusercontent.com/DickChen1992/CL-Skill-Update/main/packages/CL-Skill-Setup-V2.3.0.exe?v=c1da88bfcfb49c8c7abdeeac9ee6b9f97882a3e10d77e4f31f016314680d192e",
+                        "https://github.com/DickChen1992/CL-Skill-Update/releases/download/v2.3.0/CL-Skill-Setup-V2.3.0.exe?v=c1da88bfcfb49c8c7abdeeac9ee6b9f97882a3e10d77e4f31f016314680d192e",
+                        "https://dickchen1992.github.io/CL-Skill-Update/packages/CL-Skill-Setup-V2.3.0.exe?v=c1da88bfcfb49c8c7abdeeac9ee6b9f97882a3e10d77e4f31f016314680d192e",
+                        "https://cdn.jsdelivr.net/gh/DickChen1992/CL-Skill-Update@main/packages/CL-Skill-Setup-V2.3.0.exe?v=c1da88bfcfb49c8c7abdeeac9ee6b9f97882a3e10d77e4f31f016314680d192e"
                     ],
-    "sha256":  "FF7C7554ABA7D520D45F8A52EF56E2ED7F691CCB9CCE4E64AC1A859477713D8C",
-    "publishedAt":  "2026-12-18T15:49:34+08:00",
-    "notes":  "CL-Skill V2.2.8\n- 全部菜单中文化并重新分级，删除 Align Tool，器件聚拢快捷键改为 ds\n- 自动调整丝印固定为水平/垂直方向，底层不镜像，竖向字母在下、数字在上\n- 丝印图改用临时 PDF Film，不修改原 Gerber Film 设置\n- 集成钻孔表、iBOM、引脚对齐、铜皮避让等功能"
+    "sha256":  "C1DA88BFCFB49C8C7ABDEEAC9EE6B9F97882A3E10D77E4F31F016314680D192E",
+    "publishedAt":  "2026-12-18T23:34:56+08:00",
+    "notes":  "CL-Skill V2.3.0\n- 修复拼板库缺失及放置工艺图找不到 default-mil.dlt 的问题\n- 恢复全部有效快捷键，帮助、更新和卸载不显示快捷键\n- 完成卸载修复：清理启动项、旧快捷键、安装目录和 PanelLib 文件\n- 工艺设置改为两行三列，删除叠层 / 过孔剖面选项"
 }
